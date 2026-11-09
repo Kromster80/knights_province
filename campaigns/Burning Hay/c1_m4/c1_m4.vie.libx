@@ -1,0 +1,42 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:Đánh bại những kẻ cướp phá đã châm lửa đốt vùng đất của [$14FF14]Công tước Royce[] không phải là kết thúc. Khi thị trấn của kẻ địch bốc cháy, bạn bị [$000080]Lãnh chúa Clifford Hargrave[] thách thức, kẻ đứng sau mọi cuộc cướp phá. Bạn từ chối lùi bước và dẫn quân tiến xa hơn về phía bắc để đối mặt với đoàn tùy tùng của hắn trước khi hắn có thể tập hợp thêm lực lượng.
+
+player_01:Ngài Haytow
+player_02:Lãnh chúa Hargrave
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_hargrave_name:Lãnh chúa Hargrave
+
+obj_defeat_hargrave:Đánh bại quân đội của [$000080]Lãnh chúa Hargrave[]
+obj_enemy_troops_defeated:Kẻ địch đã bị đánh bại
+obj_player_troops_lost:Binh lính đã mất
+obj_time_left:Thời gian còn lại
+
+result_score:Điểm đạt được
+
+msg_intro_01:Quân đội của bạn tập hợp và chỉnh đốn lại. Đoàn tùy tùng của Hargrave đã gần, và bạn có thể ngửi thấy sự hồi hộp trong không khí. Những con chim hót trên cây dường như không biết rằng một trận chiến, có thể quyết định tương lai của toàn bộ quê hương bạn, sắp diễn ra. Bạn hít một hơi và chờ đợi báo cáo của trinh sát.
+
+msg_scout_report_01:[$00B3FF]Bạn:[] "Trinh sát, có tin gì?"
+msg_scout_report_02:[$00D0FF]Trinh sát Tiên phong:[] "Thưa ngài, con đường về phía bắc bị chặn bởi bộ binh. Chúng có vị trí vững chắc, và những tảng đá trong khu vực có khả năng đang che giấu một cuộc phục kích. Vị lãnh chúa và các hiệp sĩ thân cận nhất của hắn đã rút về phía sau. Cũng có lính giáo dài, có lẽ được bố trí phòng trường hợp chúng ta quyết định dùng kỵ binh xung phong vào bộ binh của chúng."
+msg_scout_report_03:[$00B3FF]Bạn:[] "Có con đường nào khác chúng ta có thể đi không? Phía tây thì sao?"
+msg_scout_report_04:[$00D0FF]Trinh sát Phía Tây:[] "Về phía tây, có một con đường hẹp dẫn lên. Chúng tôi thấy vài cung thủ ở đó, có lẽ được bố trí để phục kích trên con đường chính. Nhưng có vẻ chúng không có ai bảo vệ con đường dẫn đến phía sau của chúng."
+msg_scout_report_05:[$00B3FF]Bạn:[] "Ít nhất chúng ta có nhiều hơn một lựa chọn. Còn phía đông?"
+msg_scout_report_06:[$00D0FF]Trinh sát Phía Đông:[] "Không may ở đó. Chúng tôi không tìm thấy lối đi nào. Nhưng chúng tôi có phát hiện thêm bộ binh đang ẩn nấp trong rừng. Cũng có một ít kỵ binh nhẹ."
+msg_scout_report_07:[$00B3FF]Bạn:[] "Vậy, một khi chúng ta chiến đấu để vượt qua nút thắt đầu tiên, chúng ta có khả năng bước vào một cuộc phục kích khác nếu không cẩn thận. Toàn bộ kỵ binh của chúng đã chuyển về phía sau."
+msg_scout_report_08:[$00D0FF]Trinh sát Tiên phong:[] "Có vẻ là vậy, thưa ngài. Chúng tôi sẽ trinh sát xa hơn, nhưng không có cách nào để chúng tôi đi vòng qua kẻ địch. Có lẽ khi chúng ta tiến được, chúng tôi sẽ có thể trinh sát rộng hơn. Kẻ địch có thể đang nhận viện binh mà chúng ta chưa biết."
+msg_scout_report_09:[$00B3FF]Bạn:[] "Có thể. Được rồi, hãy chuẩn bị cho trận chiến phía trước. Chúng ta nên cố gắng kết thúc chuyện này càng nhanh càng tốt, với càng ít tổn thất càng tốt. Chúng ta không thể mạo hiểm để vị lãnh chúa nhận được viện binh."
+
+msg_knight_captured_01:[$00D0FF]Trinh sát:[] "Thưa ngài! Toàn bộ hiệp sĩ của chúng đã ngã xuống! Và chúng ta bắt được một tù nhân!"
+msg_knight_captured_02:[$00B3FF]Bạn:[] "Quy tắc hiệp sĩ rất rõ ràng. Giữ hắn sống và đưa hắn đến chỗ ta, chúng ta cần nói chuyện."
+msg_knight_captured_03:Vài khoảnh khắc sau...
+msg_knight_captured_04:[$0000C0]Hiệp sĩ Bị Bắt:[] "Cảm ơn vì lòng thương xót của ngài. Người của ngài đã chiến đấu rất tốt, chúng tôi không ngờ lại gặp phải sự kháng cự như vậy."
+msg_knight_captured_05:[$00B3FF]Bạn:[] "Ngươi có thể đền đáp lòng tốt của ta. Lãnh chúa Hargrave đâu?"
+msg_knight_captured_06:[$0000C0]Hiệp sĩ Bị Bắt:[] "Khi ông ta thấy cục diện trận chiến đang thay đổi, ông ta đã bỏ chạy."
+msg_knight_captured_07:[$00B3FF]Bạn:[] "Ông ta có thể chạy đi đâu? Về lâu đài của ông ta sao?"
+msg_knight_captured_08:[$0000C0]Hiệp sĩ Bị Bắt:[] "Tôi nghĩ không phải, thưa ngài. Lâu đài của Hargrave quá xa ở đây. Ông ta có lẽ đã đến Đội Cận Vệ Danh Dự."
+msg_knight_captured_09:[$00B3FF]Bạn:[] "Lãnh chúa Hargrave đã chiếm lâu đài của Công tước Royce?!"
+msg_knight_captured_10:[$0000C0]Hiệp sĩ Bị Bắt:[] "Vâng, đúng vậy. Công tước Royce đã kịp lẩn đi, nhưng Lãnh chúa Hargrave muốn xử lý ngài trước khi chúng tôi cố gắng tìm ông ấy."
+msg_knight_captured_11:[$00B3FF]Bạn:[] "Cảm ơn ngươi. Ta sẽ tôn trọng quy tắc và chuộc ngươi về cho gia đình ngươi với một mức giá công bằng, hiệp sĩ tốt. Một khi chúng ta xong việc ở đây, chúng ta sẽ chuẩn bị lôi Hargrave ra khỏi Đội Cận Vệ Danh Dự."
+
+msg_outro_01:Hargrave có thể đã trốn thoát, nhưng giờ bạn biết tìm hắn ở đâu. Bạn biết mình nên tiến xa hơn về phía Bắc, hướng đến lâu đài của Royce, và cố gắng tìm chính Công tước.

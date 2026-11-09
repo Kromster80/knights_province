@@ -1,0 +1,122 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:Bạn đã đối mặt trực diện với lời thách thức của [$000080]Lãnh chúa Clifford Hargrave[] và một lần nữa đánh bại quân của hắn. Hắn bỏ lại đoàn tùy tùng khi chạy trốn về phía lâu đài của [$14FF14]Công tước Royce[]. [$61793F]Graham[] đề nghị giúp bạn bắt giữ lãnh chúa đang bỏ chạy. Tự hỏi những bất ngờ nào đang chờ đợi ở phía bắc, bạn phái người của Graham đi trước để lập bàn đạp trước khi lực lượng chính của bạn cùng bạn đến.
+
+player_01:Ngài Haytow
+player_02:Lãnh chúa Hargrave
+player_03:Người tị nạn
+player_04:Trại Bao Vây
+player_05:Công tước Royce
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_graham_name:Graham
+hero_aston_name:Đội trưởng Aston
+hero_royce_name:Công tước Royce
+hero_hargrave_name:Lãnh chúa Hargrave
+
+obj_destroy_siege_town:Phá hủy thị trấn của [$518FCF]Trại Bao Vây[]
+obj_defeat_siege_army:Đánh bại quân đội của [$518FCF]Trại Bao Vây[]
+obj_destroy_hargrave_town:Phá hủy thị trấn của [$000080]Lãnh chúa Hargrave[]
+obj_defeat_hargrave_army:Đánh bại quân đội của [$000080]Lãnh chúa Hargrave[]
+obj_discover_supply:Tìm con đường tiếp tế của kẻ địch
+
+msg_intro_01:Graham được giao nhiệm vụ dựng trại căn cứ của bạn trước khi bạn đến. Khi bạn tiến đến địa điểm đã thỏa thuận, bạn nghe thấy tiếng hò hét chiến đấu. Graham và người của anh ta cần giúp đỡ!
+
+msg_supply_no_storehouse:Xe tiếp tế đã đến, nhưng không tìm thấy kho chứa hợp lệ nào để chúng đổ tài nguyên vào. Chúng đang chờ lệnh của bạn.
+
+msg_graham_died_01:Bọn tấn công địch đã bị đánh bại, nhưng nhiều đồng minh của bạn cũng vậy. Bạn nhận ra một trong những người đã ngã xuống ngay lập tức.
+msg_graham_died_02:[$61793F]Graham:[] "Xin thứ lỗi, thưa ngài... Quá nhiều kẻ..."
+msg_graham_died_03:[$00B3FF]Bạn:[] "Không có gì phải thứ lỗi, ngươi đã chiến đấu rất tốt."
+msg_graham_died_04:[$61793F]Graham:[] "Vâng, nhưng mũi tên này không đi đâu cả... Tôi sắp chết, và cả hai chúng ta đều biết điều đó."
+msg_graham_died_05:[$00B3FF]Bạn:[] "Nó quá gần tim. Ta xin lỗi. Ta có thể làm gì cho ngươi không?"
+msg_graham_died_06:[$61793F]Graham:[] "Vâng. Hãy khiến bọn khốn này phải trả giá... Cẩn thận... Hargrave giữ trại bao vây của hắn ở phía đông... Nhưng công tước hẳn đang ở gần..."
+msg_graham_died_07:[$00B3FF]Bạn:[] "Công tước Royce? Ngươi có biết ông ấy ở đâu không?"
+msg_graham_died_08:[$61793F]Graham:[] "... Gần. Sẽ... đến... sớm..."
+msg_graham_died_09:[$00B3FF]Bạn:[] "... Các binh lính! Hoàn thành trại và chuẩn bị trinh sát khu vực! Kẻ địch của chúng ta không được bất ngờ đánh úp lần nữa!"
+
+msg_captain_arrives_01:Âm thanh của một đơn vị hành quân xuống con đường mà bạn đã đến trước đó ngay lập tức khiến bạn căng thẳng...
+msg_captain_arrives_02:[$00B3FF]Bạn:[] "Dừng lại! Ai đó?!"
+msg_captain_arrives_03:[$0073FF]Đội trưởng Aston:[] "Tôi mong được chào đón nồng nhiệt hơn, thưa ngài. Thật tốt khi thấy ngài vẫn còn sống."
+msg_captain_arrives_04:[$00B3FF]Bạn:[] "Aston! Ngươi làm gì ở đây?"
+msg_captain_arrives_05:[$0073FF]Đội trưởng Aston:[] "Haytow an toàn. Tôi nghĩ ngài sẽ cần giúp đỡ, nên tôi giao thị trấn cho gã Linton đã giúp ngài với bọn cướp trước đó."
+msg_captain_arrives_06:[$00B3FF]Bạn:[] "Được rồi, lúc này chúng ta có thể dùng mọi sự giúp đỡ. Ngươi và người của ngươi được hoan nghênh nhất! Tuy nhiên, kẻ địch của chúng ta có lẽ được củng cố và tiếp tế tốt. Chúng ta cần thu hẹp khoảng cách đó càng sớm càng tốt."
+msg_captain_arrives_07:[$0073FF]Đội trưởng Aston:[] "Tôi không thể giúp về vế đầu. Tôi chưa bao giờ giỏi xây dựng, nhưng tôi có thể giúp về vế sau."
+msg_captain_arrives_08:[$00B3FF]Bạn:[] "Ngươi có ý gì, Đội trưởng?"
+msg_captain_arrives_09:[$0073FF]Đội trưởng Aston:[] "Dù sao ngài cũng là Haytow của xứ Haytow, thưa ngài! Ai khác ngoài ngài nên được tiếp tế tốt chứ? Tôi đã thiết lập một tuyến tiếp tế từ quê nhà. Chúng ta sẽ sớm ngập trong ngũ cốc. Chỉ cần đảm bảo ngài có một kho chứa để xe có thể vào."
+msg_captain_arrives_10:[$00B3FF]Bạn:[] "Đó là tin tuyệt vời. Mhm. Ta tự hỏi liệu kẻ địch của chúng ta có thiết lập tuyến tiếp tế tương tự không."
+
+msg_bridge_explored_01:Trinh sát báo cáo từ phía đông...
+msg_bridge_explored_02:[$00D0FF]Trinh sát:[] "Thưa ngài! Có một cây cầu gỗ hẹp ngay phía đông trại của chúng ta."
+msg_bridge_explored_03:[$00B3FF]Bạn:[] "Thú vị. Nó có thể dẫn đến một điểm yếu trong phòng thủ của kẻ địch, hoặc đến một trong những con đường tiếp tế của chúng. Chúng ta nên xem có gì phía sau, nhưng hãy cảnh giác. Đó có thể là một cái bẫy."
+
+msg_ford_explored_01:Trinh sát của bạn báo cáo từ phía đông bắc...
+msg_ford_explored_02:[$00D0FF]Trinh sát:[] "Chúng tôi đã phát hiện một bến cạn gần đây, thưa ngài."
+msg_ford_explored_03:[$00B3FF]Bạn:[] "Có vẻ an toàn để vượt qua không?"
+msg_ford_explored_04:[$00D0FF]Trinh sát:[] "Hoàn toàn không. Có công sự ở phía bên kia, và quân địch ở vị trí phòng thủ vững chắc. Chúng tôi tin đó là trại bao vây của kẻ địch, trước đây được dùng để phát động cuộc tấn công chiếm lâu đài, thưa ngài. Kẻ địch vẫn bảo vệ và tiếp tế cho nó."
+msg_ford_explored_05:[$00B3FF]Bạn:[] "Tấn công trực diện qua bến cạn sẽ tốn kém, nhưng để lộ phía sau cho trại đó trong khi chúng ta cố đánh chiếm lâu đài cũng vậy. Tuy nhiên, có lẽ có cách khác..."
+
+msg_broken_bridge_explored_01:Một trinh sát báo cáo từ phía đông bắc...
+msg_broken_bridge_explored_02:[$00D0FF]Trinh sát:[] "Đây từng là cây cầu dẫn đến cổng chính."
+msg_broken_bridge_explored_03:[$00B3FF]Bạn:[] "Hoặc, những gì còn lại của nó. Thật không may. Làm sao chúng ta qua sông được?"
+msg_broken_bridge_explored_04:[$00D0FF]Trinh sát:[] "Điều đó tùy thuộc vào ngài, thưa ngài. Những gì tôi có thể nói là đây không phải là cách. Tôi nghĩ chính những người phòng thủ đã làm sập nó khi lâu đài bị tấn công."
+msg_broken_bridge_explored_05:[$00B3FF]Bạn:[] "Đúng là những chiến binh kiên cường. Chúng ta sẽ tôn vinh ký ức của họ bằng cách khiến Hargrave phải quỳ gối."
+
+msg_northern_bridge_explored_01:Trinh sát báo cáo từ phía bắc...
+msg_northern_bridge_explored_02:[$00D0FF]Trinh sát:[] "Một cây cầu dẫn đến thị trấn. Tin tốt là nó vẫn còn đứng vững."
+msg_northern_bridge_explored_03:[$00B3FF]Bạn:[] "Và tin xấu?"
+msg_northern_bridge_explored_04:[$00D0FF]Trinh sát:[] "Đầy kẻ địch, và được canh gác bởi các tháp."
+msg_northern_bridge_explored_05:[$00B3FF]Bạn:[] "Chẳng có gì đáng ngạc nhiên. Chúng ta sẽ dùng mặt mình để chặn tên của kẻ địch nếu cố vượt qua đây."
+msg_northern_bridge_explored_06:[$00D0FF]Trinh sát:[] "Lâu đài có vẻ bị hư hại và phần lớn không được canh gác, thưa ngài."
+
+msg_enemy_supply_spotted_01:Báo cáo trinh sát đến từ phía đông...
+msg_enemy_supply_spotted_02:[$00D0FF]Trinh sát:[] "Tin tốt, thưa ngài! Chúng tôi đã tìm ra con đường mà kẻ địch dùng để tiếp tế cho trại bao vây trước đây của chúng."
+msg_enemy_supply_spotted_03:[$00B3FF]Bạn:[] "Làm tốt lắm. Nó ở đâu?"
+msg_enemy_supply_spotted_04:[$00D0FF]Trinh sát:[] "Ở bờ bên kia, đến từ phía nam."
+msg_enemy_supply_spotted_05:[$00B3FF]Bạn:[] "Nếu vậy, có lẽ chúng ta có thể thử phục kích và đánh cắp tiếp tế của chúng..."
+msg_enemy_supply_spotted_06:[$00D0FF]Trinh sát:[] "Vâng, thưa ngài. Chúng ta chỉ cần chờ đoàn xe tiếp tế tiếp theo đến. Vấn đề duy nhất là kẻ địch đang canh gác khu vực bằng kỵ binh. Chúng ta sẽ cần lẻn qua chúng bằng cách nào đó hoặc loại bỏ chúng trước."
+
+msg_duke_arrives_01:Graham đã không nhầm... công tước đã ở rất gần! Ông ấy đến, theo sau là quân đội của mình.
+msg_duke_arrives_02:[$14FF14]Công tước Royce:[] "Hargrave! Đồ sâu bọ nhớp nhúa! Ngươi nghĩ ngươi có thể chiếm lâu đài của ta và giữ nó trong bàn tay bẩn thỉu, quanh co của ngươi sao?! Nhân danh tất cả những gì thiêng liêng, nhân danh di sản của gia tộc ta và nhân danh mùi hôi của ngươi, đồ hèn nhát nhớp nhúa, ta thề sẽ chặt đầu ngươi trước khi mặt trời lặn!"
+msg_duke_arrives_03:[$00B3FF]Bạn:[] "Đó là một lời hứa lớn đấy, Công tước."
+msg_duke_arrives_04:[$14FF14]Công tước Royce:[] "Haytow! Ta rất tiếc khi nghe tin về cha ngươi. Ngươi là một phước lành, cậu bé. Trong khi ngươi đuổi theo con chó đó, ta đã có đủ thời gian để tập hợp lại quân và chuẩn bị phản công."
+msg_duke_arrives_05:[$00B3FF]Bạn:[] "Thật tuyệt vời. Vậy, kế hoạch của ngài là gì?"
+msg_duke_arrives_06:[$14FF14]Công tước Royce:[] "Tường lâu đài của ta đã bị chọc thủng, và nhờ có ngươi, Hargrave không có đủ thời gian để sửa chữa chúng đúng cách. Nếu chúng ta đến lâu đài từ phía đông, chúng ta có thể lẻn vào và giải phóng thị trấn từ đó."
+msg_duke_arrives_07:[$00B3FF]Bạn:[] "Nghe có vẻ là một lựa chọn, nhưng nếu chúng ta theo đuổi nó, trước tiên chúng ta cần vượt qua trại bao vây của kẻ địch."
+msg_duke_arrives_08:[$14FF14]Công tước Royce:[] "Vậy sao? Chà, có vẻ chúng ta có khá nhiều việc phải làm. Ta sẽ tấn công từ phía nam. Hãy giúp ta theo bất kỳ cách nào ngươi thấy phù hợp, Haytow. Tham gia cùng quân của ta, hoặc tấn công nơi ngươi nghĩ sẽ có lợi nhất. Ta sẽ tin vào phán đoán của ngươi về cách sử dụng người của ngươi."
+
+msg_hargrave_exposed_01:Trại bao vây trước đây đang bốc cháy, và những kẻ phòng thủ của nó đã bị đánh bại.
+msg_hargrave_exposed_02:[$00B3FF]Bạn:[] "Cuối cùng cũng có tiến triển. Giờ chúng ta có thể tập trung vào Hargrave."
+msg_hargrave_exposed_03:[$0073FF]Đội trưởng Aston:[] "Sẽ không dễ để lôi chúng ra khỏi lâu đài đó đâu, thưa ngài."
+msg_hargrave_exposed_04:[$00B3FF]Bạn:[] "Chúng đã chọc thủng lâu đài bằng cách nào đó, và nó dễ bị tổn thương hơn từ phía đông. Hẳn phải có một lối vào."
+
+msg_hargrave_runs_01:Lâu đài đã thất thủ, thị trấn được giải phóng. Bạn tìm Hargrave, nhưng vô ích.
+msg_hargrave_runs_02:[$00B3FF]Bạn:[] "Hắn đâu?!"
+msg_hargrave_runs_03:[$0073FF]Đội trưởng Aston:[] "Không tìm thấy ở đâu cả, thưa ngài. Hắn có thể đã trốn vào lâu đài. Hoặc, hắn đã chạy vào trại bao vây của hắn."
+msg_hargrave_runs_04:[$00B3FF]Bạn:[] "Lâu đài có vẻ bị bỏ hoang. Chúng ta nên lục soát nó, cho chắc chắn, nhưng ta e rằng chúng ta sẽ phải lôi hắn ra khỏi trại đó."
+
+msg_hargrave_prepares_attack_01:Một trinh sát đến từ phía bắc...
+msg_hargrave_prepares_attack_02:[$00D0FF]Trinh sát:[] "Thưa ngài! Lãnh chúa Hargrave có vẻ đang chuẩn bị một cuộc tấn công lớn chống lại chúng ta!"
+msg_hargrave_prepares_attack_03:[$00B3FF]Bạn:[] "Chúng ta biết chúng sẽ không chỉ đứng nhìn chúng ta bao vây. Chuẩn bị vị trí phòng thủ!"
+
+msg_outro_01:Toàn bộ quân của Hargrave đã bị đánh bại hoặc đã đầu hàng. Vị lãnh chúa được đưa đến chỗ bạn và Công tước Royce.
+msg_outro_02:[$14FF14]Công tước Royce:[] "Hargrave. Hãy cho ta một lý do chính đáng-"
+msg_outro_03:[$000080]Lãnh chúa Clifford Hargrave:[] "Để tha mạng cho ta? Có rất nhiều, Công tước. Đầu tiên, ta có thể được chuộc với một khoản tiền lớn. Và, danh dự của ngài-"
+msg_outro_04:[$14FF14]Công tước Royce:[] "Danh dự của ta? Ngươi dám nói về danh dự?! Điều ta muốn từ ngươi là một lý do chính đáng tại sao ngươi lại làm tất cả những điều này!"
+msg_outro_05:[$000080]Lãnh chúa Hargrave:[] "Royce... Ngài nên biết rõ hơn ai hết rằng nhà vua của chúng ta là một kẻ ngốc. Ông ấy trẻ, thiếu kinh nghiệm, và liên tục chứng tỏ không thể học hỏi. Ông ấy không thực sự cai trị vương quốc, và khi ông ấy cố gắng làm vậy, ông ấy chỉ thành công trong việc xúc phạm giới quý tộc của mình bằng những quyết định vội vàng và tồi tệ. Không thể để ông ấy cai trị thêm nữa. Thống chế sẽ là một vị vua tốt hơn nhiều."
+msg_outro_06:[$14FF14]Công tước Royce:[] "... Giờ ngươi đang nói về tội phản quốc cao độ."
+msg_outro_07:[$000080]Lãnh chúa Hargrave:[] "Ta đoán là vậy. Nhưng ta thấy thú vị là ngài đã không phản bác những tuyên bố của ta về nhà vua của chúng ta."
+msg_outro_08:[$14FF14]Công tước Royce:[] "Tuyên bố của ngươi là tuyên bố của ngươi, và không có gì khác để bào chữa, ngươi vẫn là kẻ phản bội. Còn về ta... ta sẽ không theo Thống chế Greedfare."
+msg_outro_09:[$000080]Lãnh chúa Hargrave:[] "Vậy, giờ sao? Ngài sẽ đòi gia đình ta bao nhiêu tiền chuộc, ta tự hỏi, trước khi ta thấy cái gọi là công lý của nhà vua? Nếu ông ấy còn có thể giữ được ngôi vua, tức là."
+msg_outro_10:[$14FF14]Công tước Royce:[] "Đó thường là phong tục, đúng vậy. Nhưng ta không thể để ngươi đi, Lãnh chúa Clifford Hargrave. Ta thấy ngươi phạm tội phản quốc cao độ chống lại nhà vua của chúng ta, Bệ hạ Benton II của Westford, và ngươi đã xúc phạm ta, vùng đất của ta và người dân của ta rất nhiều. Vì những tội ác này, ta tuyên án ngươi tử hình. Ngươi sẽ bị chặt đầu bằng kiếm, đúng với địa vị của ngươi. Việc hành quyết sẽ diễn ra ở đây và ngay bây giờ."
+
+msg_outro_11:Hargrave bị hành quyết. Dù bạn không thích con người đó, hắn đã đối mặt với số phận cuối cùng mà không chớp mắt. Bạn tìm được một khoảnh khắc để nói chuyện với công tước sau đó.
+msg_outro_12:[$00B3FF]Bạn:[] "Chuyện với Hargrave... Ta có thể hỏi tại sao ngài lại hành quyết hắn ngay tại chỗ không?"
+msg_outro_13:[$14FF14]Công tước Royce:[] "Chúng ta là quý tộc, Haytow trẻ. Tại sao điều đó lại có thể?"
+msg_outro_14:[$00B3FF]Bạn:[] "Chúng ta được sinh ra là quý tộc. Và chúng ta đã thề với lãnh chúa của mình."
+msg_outro_15:[$14FF14]Công tước Royce:[] "Được sinh ra không có ý nghĩa gì. Nhưng thề một lời thề, đó là điều ngươi làm, tự mình, có ý thức và tự nguyện. Đó là điều đảm bảo ngươi là quý tộc thực sự. Lời nói của ngươi, lời thề của ngươi. Ta đã thề sẽ chặt đầu Hargrave, và ngươi đã chứng kiến điều đó. Dù hắn nói gì để bào chữa, ta không thể để hắn đi. Ta sẽ hạ mình xuống ngang hắn, ta sẽ trở thành kẻ phá thề. Và, ít nhất là trong lúc này, hắn sẽ sống để chế giễu ta vì điều đó, và để đảm bảo mọi người đều biết."
+msg_outro_16:[$00B3FF]Bạn:[] "Có lẽ ngài nên tránh thề chặt đầu ngay từ đầu. Hắn có thể đã giúp chúng ta khám phá chuyện gì đang xảy ra."
+msg_outro_17:[$14FF14]Công tước Royce:[] "Có lẽ ta đã vội vàng. Nhưng không cần sự giúp đỡ của hắn. Thống chế Greedfare chưa bao giờ là bạn thực sự của nhà vua cũ, và khi Benton II lên ngôi, ông ta phản đối ông ấy bất cứ khi nào có thể. Sự thiếu kinh nghiệm của Benton chỉ giúp làm leo thang mọi thứ và biến chúng thành chuyện cá nhân. Greedfare bắt đầu nổi loạn, và Hargrave biết quá rõ ta sẽ không ủng hộ bước đi của họ."
+msg_outro_18:[$00B3FF]Bạn:[] "Lời thề của ngài với nhà vua quan trọng đến vậy sao?"
+msg_outro_19:[$14FF14]Công tước Royce:[] "Không chỉ lời thề của ta. Nếu bất kỳ ai cũng có thể tự nhận ngai vàng chỉ vì họ không thích người đang ngồi trên đó, vương quốc sẽ tự xé nát mình trong những cuộc nội chiến không hồi kết. Trật tự là điều giữ chúng ta ổn định. Dù nhà vua của chúng ta có không phù hợp đến đâu, ông ấy cần phải cai trị, hoặc tự nguyện thoái vị nhường cho một người có thể cai trị tốt hơn. Giờ ngươi đã giúp ta với mớ hỗn độn này, ta cần đối phó với Greedfare. Đây không phải là kết thúc đâu, cậu bé."
+msg_outro_20:[$00B3FF]Bạn:[] "Ta có thể giúp gì?"
+msg_outro_21:[$14FF14]Công tước Royce:[] "Ta đã hy vọng ngươi sẽ hỏi. Quân đội của Thống chế rất mạnh và dày dạn kinh nghiệm. Nhưng ông ta phụ thuộc rất nhiều vào các mỏ ở phía bắc dưới sự kiểm soát của mình. Chúng cung cấp cho ông ta thép và vàng. Không chiếm được chúng, chúng ta không có cơ hội. Nhưng với chúng... chúng ta có thể cân bằng thế cờ. Theo ta."

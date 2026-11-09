@@ -1,0 +1,81 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:[$0000FF]Thống chế Greedfare[] đã gửi viện binh đến các mỏ bạn chiếm được, do tay sai trung thành của ông ta, [$0061FF]Ngài Blackberry[], chỉ huy. May mắn thay, Blackberry đến muộn, nhưng giờ hắn định bảo vệ những mỏ cuối cùng còn lại chống lại bạn.
+
+player_01:Ngài Haytow
+player_02:Các Mỏ
+player_03:Ngài Blackberry
+player_04:Lính Đánh Thuê
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_aston_name:Đội trưởng Aston
+hero_william_name:William
+hero_blackberry_name:Ngài Blackberry
+
+obj_destroy_mines_town:Phá hủy thị trấn [$00D4A8]Các Mỏ[]
+obj_defeat_mines_army:Đánh bại quân đội [$00D4A8]Các Mỏ[]
+obj_destroy_blackberry_town:Phá hủy thị trấn [$0061FF]Blackberry[]
+obj_defeat_blackberry_army:Đánh bại quân đội [$0061FF]Blackberry[]
+obj_visit_mercenary:Thăm [$FF0000]Lính Đánh Thuê[]
+
+dialog_mercenary:[$FF0000]William:[] "Ta thấy ngươi đã chuẩn bị sẵn vàng. Ngươi biết thỏa thuận rồi: ngươi gửi cho chúng ta 45 vàng từ trại của ngươi, và chúng ta sẽ cho ngươi hoặc 6 chiến binh kiếm, 9 lính kích, hoặc 9 lính nỏ. Ngươi chọn gì?"
+dialog_mercenary_not_ready:[$FF0000]William:[] "Này, xin lỗi, nhưng ta không nghĩ ngươi có trại với đủ vàng sẵn sàng cho chúng ta. Quay lại khi ngươi đã dự trữ ít nhất 45 vàng trong một trại."
+mercenary_btn_swords:6 kiếm
+mercenary_btn_halberds: 9 kích
+mercenary_btn_crossbows:9 nỏ
+mercenary_btn_cancel:Hủy
+mercenary_sword_name:Chiến binh kiếm đánh thuê
+mercenary_halberd_name:Lính kích đánh thuê
+mercenary_crossbow_name:Lính nỏ đánh thuê
+
+msg_intro_01:Một nửa khu vực đã thuộc về bạn. Trận chiến đã tàn phá các công trình và thiết bị, và một số kẻ địch tháo chạy đã đảm bảo làm sập các mỏ trước khi biến mất.
+msg_intro_02:[$00B3FF]Bạn:[] "Các mỏ thật là khổng lồ. Không ngạc nhiên khi công tước muốn chiếm chúng. Chúng ta có thể dễ dàng xây dựng lại những gì bị phá hủy và sau đó tận dụng tài nguyên."
+msg_intro_03:[$00D0FF]Trinh sát:[] "Ước gì tôi có tin tốt cho ngài, thưa ngài. Tôi không có."
+msg_intro_04:[$00B3FF]Bạn:[] "... Thật sự không có chút nghỉ ngơi nào cho chúng ta, phải không? Được rồi. Nói đi, người lính."
+msg_intro_05:[$00D0FF]Trinh sát:[] "Greedfare có một đội quân gần đây. Quân mang màu cờ của ông ta đang hành quân về phía chúng ta. Chúng đã dựng trại ở phía tây nam, và có vẻ chúng được Ngài Blackberry chỉ huy."
+msg_intro_06:[$00B3FF]Bạn:[] "Ngài Blackberry? Ta nhớ hắn - hắn luôn là tay sai trung thành của thống chế. Điều này có nghĩa chúng định cắt đứt chúng ta khỏi những mỏ còn lại."
+msg_intro_07:[$00D0FF]Trinh sát:[] "Vùng hoang dã quá rộng lớn và thoáng đãng cho việc đó, thưa ngài. Chúng đã chọn một vị trí được củng cố tốt ở hạ lưu sông. Chúng ta vẫn có thể tấn công những mỏ còn lại, nếu ngài muốn."
+msg_intro_08:[$00B3FF]Bạn:[] "Tấn công các mỏ mà không đánh bại quân của Ngài Blackberry sẽ khiến chúng ta bị hở trước các cuộc phản công của kẻ địch. Nghe có vẻ mạo hiểm."
+msg_intro_09:[$00D0FF]Trinh sát:[] "Có thể đến các mỏ qua hai cây cầu có thể phòng thủ. Chúng tôi đã phát hiện vài xe chở hàng. Không nghi ngờ gì các mỏ sẽ tiếp tế thép cho trại chiến tranh của Blackberry."
+msg_intro_10:[$00B3FF]Bạn:[] "Vậy, nếu chúng ta tấn công các mỏ, Ngài Blackberry có thể đánh vào căn cứ và phía sau của chúng ta. Nếu chúng ta tấn công Ngài Blackberry, các mỏ sẽ tiếp tế tài nguyên cho hắn. Tuyệt thật."
+msg_intro_11:[$00D0FF]Trinh sát:[] "Lựa chọn là của ngài, thưa ngài. Còn một điều nữa: chúng tôi đã phát hiện một trại lính đánh thuê gần đây. Có lẽ họ đáng để đến thăm?"
+
+
+msg_mercenary_met_01:Một người đàn ông lớn tuổi trong bộ giáp xanh đang chờ bạn. Theo sau ông ta là những cựu binh dày dạn, nhìn bạn với vẻ tò mò.
+msg_mercenary_met_02:[$FF0000]William:[] "Chào mừng. Ngươi có thể gọi ta là William. Ngươi là ai, cậu bé?"
+msg_mercenary_met_03:[$00B3FF]Bạn:[] "Edgar Haytow. Ngươi đứng về phe nào, William?"
+msg_mercenary_met_04:[$FF0000]William:[] "Phe? Không có phe nào cho ta đứng cả, cậu bé. Vùng đất của ta đã bị quá nhiều cuộc chiến tàn phá để ta chiến đấu cho người khác. Và ta đã quá già để đập vỡ sọ người. Nhưng, ta có thể nói rằng khác với ta, ngươi cần vài chiến binh cho những cuộc đấu tranh của mình."
+msg_mercenary_met_05:[$00B3FF]Bạn:[] "Người của ngươi có vẻ dày dạn kinh nghiệm. Cần gì để họ chiến đấu cho ta?"
+msg_mercenary_met_06:[$FF0000]William:[] "Chỉ là chuyện tiền bạc đơn giản. Chiến binh của ta là lính đánh thuê, và là những kẻ rất dày dạn. Mỗi người trong số họ có thể dễ dàng làm công việc của hai tên lính mới mà ngươi có đang chiến đấu cho mình."
+msg_mercenary_met_07:[$00B3FF]Bạn:[] "Bao nhiêu? Ngươi thấy đấy, ta không hẳn là người giàu nhất vương quốc."
+msg_mercenary_met_08:[$FF0000]William:[] "Điều ta thấy là một kẻ vừa chiếm được vài mỏ giàu nhất vương quốc. Ngươi hoàn toàn có thể chi trả cho dịch vụ của chúng ta. Mang cho ta 45 vàng, và với số đó, ngươi có thể có 9 chiến binh kiếm, 6 lính kích, hoặc 6 lính nỏ. Nhưng hãy nhớ, chúng ta không quen biết nhau, và bản thân ta thì ở lại đây."
+msg_mercenary_met_09:[$00B3FF]Bạn:[] "Đó là một cái giá cắt cổ. Ta sẽ cân nhắc. Người của ngươi tốt hơn phải đáng giá đó."
+msg_mercenary_met_10:[$FF0000]William:[] "Ồ, chắc chắn rồi. Nếu ngươi muốn thuê vài lính đánh thuê của ta, tất cả những gì ngươi phải làm là đến nói chuyện với ta lần nữa. Họ sẽ đến với đầy đủ trang bị và được ăn no. Ngươi có thể dùng họ tùy ý."
+
+msg_outro_01:Những người lính cuối cùng bảo vệ các mỏ vừa đầu hàng bạn. Ngày hôm nay lại thuộc về bạn.
+msg_outro_02:[$0061FF]Ngài Blackberry:[] "Đánh hay lắm, Haytow. Ta nhớ ngươi ít nhất cũng tầm thường về kiếm thuật, nhưng có chút khôn ngoan chiến thuật tạm được - giờ đó là điều mới với ta."
+msg_outro_03:[$00B3FF]Bạn:[] "Đó là tất cả những gì ngươi có sao, Ngài Blackberry? Những lời lăng mạ không thể giúp ngươi thắng một cuộc chiến, và hiện tại ngươi đang thua một cuộc."
+msg_outro_04:[$0061FF]Ngài Blackberry:[] "Tất nhiên, đây hoàn toàn không phải tất cả những gì ta có. Ta phải thừa nhận điều này: ta không ngờ ngươi trụ được một ngày chống lại quân của ta. Ta sẽ không đánh giá thấp ngươi lần nữa. Ta sẽ trở lại. Tạm biệt."
+
+msg_outro_05:Vài khoảnh khắc sau, đội trưởng của bạn đến với vẻ mặt lo lắng.
+msg_outro_06:[$0073FF]Đội trưởng Aston:[] "Thưa ngài, vài hiệp sĩ của Greedfare đã đến chỗ chúng ta và hạ vũ khí. Tôi nghĩ tôi thực sự biết một vài người trong số họ nữa. Chúng ta nên làm gì với họ?"
+msg_outro_07:[$00B3FF]Bạn:[] "Ta muốn nói chuyện với họ. Không có hại gì trong việc đó."
+msg_outro_08:[$0073FF]Đội trưởng Aston:[] "Tôi cho là vậy, thưa ngài. Tôi sẽ cho đưa họ đến chỗ ngài."
+
+msg_outro_09:[$00B3FF]Bạn:[] "Trận chiến đã kết thúc, nhưng cuộc chiến thì chưa. Tại sao các ngươi lại đầu hàng quân của ta?"
+msg_outro_10:[$0000FF]Ngài Everett:[] "Những gì Thống chế làm chưa bao giờ đúng với chúng tôi, Ngài Haytow. Chúng tôi được trao lựa chọn hoặc phản bội nhà vua của chúng ta, hoặc phản bội lãnh chúa của chúng ta. Dù thế nào, chúng tôi cũng sẽ là kẻ phản bội với ai đó. Nhưng, nếu chúng tôi phản bội Greedfare, ông ta sẽ làm gương cho cả chúng tôi và gia đình chúng tôi. Chúng tôi không có ai ủng hộ chống lại cơn thịnh nộ của ông ta. Cho đến bây giờ."
+msg_outro_11:[$00B3FF]Bạn:[] "Vậy các ngươi đã phản bội nhà vua của chúng ta, để tránh phản bội lãnh chúa của mình, và giờ, khi thế cờ đổi chiều, các ngươi muốn phản bội lãnh chúa của mình để... Ta xin lỗi, nhưng tại sao ta nên tin bất kỳ ai trong các ngươi?"
+msg_outro_12:[$0000FF]Ngài Everett:[] "Vì Greedfare còn lâu mới thua, Ngài Haytow. Tất cả những gì ngài làm là ngăn ông ta có thêm thép và vàng. Điều đó không khiến kho hàng và két sắt của ông ta cạn khô qua một đêm. Ngài sẽ cần mọi sự giúp đỡ có thể để thắng."
+msg_outro_13:[$00B3FF]Bạn:[] "Các ngươi còn có thể nói cho ta biết gì nữa?"
+msg_outro_14:[$0000FF]Ngài Everett:[] "Blackberry nhận ra hắn không thể đánh bại ngài ở đây. Ngài đã quá cố thủ. Hắn rút lui để dụ ngài ra ngoài. Nếu ngài truy đuổi, hắn sẽ đặt phục kích."
+msg_outro_15:[$00B3FF]Bạn:[] "Ta không thể ở lại đây. Greedfare phải bị xử lý, và nếu ta bỏ qua Blackberry, hắn sẽ được tự do quấy rối các đoàn xe tiếp tế của ta. Ta cần đánh bại hắn khi quân của hắn đang suy yếu và tan rã."
+msg_outro_16:[$0000FF]Ngài Everett:[] "Hắn đã ra lệnh rút lui từ lâu rồi, Ngài Haytow. Tất cả những điều này chỉ là một phần trong kế hoạch của hắn."
+msg_outro_17:[$00B3FF]Bạn:[] "Vậy, ngươi đề xuất gì?"
+msg_outro_18:[$0000FF]Ngài Everett:[] "Hãy phi ngựa đuổi theo hắn, như ngài dự định. Chúng tôi sẽ chiến đấu cho ngài, nếu ngài nhận chúng tôi. Blackberry xảo quyệt, nhưng hắn quá kiêu ngạo để lường trước việc chúng tôi tham gia cùng ngài. Quân của hắn sẽ không sẵn sàng cho điều đó. Chúng tôi có thể tạo ra sự khác biệt ngài cần."
+
+msg_outro_19:Bạn dành một chút thời gian để nói chuyện riêng với đội trưởng của mình.
+msg_outro_20:[$0073FF]Đội trưởng Aston:[] "Thưa ngài, nếu tôi có thể... Tôi không thể bảo đảm cho tất cả bọn họ. Ngài cần hết sức cẩn thận với nhóm này. Nhưng... tôi nghĩ chúng ta có thể tin ít nhất một vài người trong số họ. Và trực giác mách bảo tôi Blackberry có vài bất ngờ khó chịu dành cho chúng ta. Có lẽ chúng ta nên có một bất ngờ khó chịu của riêng mình."
+msg_outro_21:[$00B3FF]Bạn:[] "Toàn bộ chiến dịch này đang trở nên ngày càng mạo hiểm. Chúng ta phải kết liễu Blackberry. Ngay bây giờ."
+msg_outro_22:[$0073FF]Đội trưởng Aston:[] "Còn các hiệp sĩ?"
+msg_outro_23:[$00B3FF]Bạn:[] "Chúng ta nhận họ. Nhưng hãy mở to cả hai mắt."
+msg_outro_24:[$0073FF]Đội trưởng Aston:[] "Tôi luôn làm vậy, thưa ngài."

@@ -1,0 +1,87 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:[$14FF14]Công tước Royce[] đã giao cho bạn nhiệm vụ chiếm một số mỏ do [$0000FF]Thống chế Greedfare[] kiểm soát. Vì quân đội của bạn thiếu tài nguyên để huấn luyện lực lượng tinh nhuệ, bạn phải tiến hành cẩn thận và dựa vào yếu tố bất ngờ. Ngoài ra, vì khu vực này thiếu vật liệu xây dựng phù hợp, bạn đã phải mang theo một lượng lớn đá.
+
+player_01:Ngài Haytow
+player_02:Mỏ Cũ
+player_03:Mỏ Mới
+player_04:Thương nhân
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_aston_name:Đội trưởng Aston
+hero_albrecht_name:Thương nhân Albrecht
+
+obj_destroy_new_town:Phá hủy thị trấn của [$0000FF]Mỏ Mới[]
+obj_defeat_new_army:Đánh bại quân đội của [$0000FF]Mỏ Mới[]
+obj_destroy_old_town:Phá hủy thị trấn [$0061FF]Mỏ Cũ[]
+obj_defeat_old_army:Đánh bại quân đội [$0061FF]Mỏ Cũ[]
+obj_time_to_be_spotted:Thời gian đến khi bị phát hiện: [$00FFFF]
+obj_talk_to_traders:Nói chuyện với [$808080]Thương nhân[]
+obj_steel_trade:Sắt
+obj_cloth_trade:Vải
+obj_trade_ready: [$00FFFF]có thể giao dịch
+obj_trade_not_ready: [$0000FF]không thể giao dịch
+obj_trade_done: [$00FF00]đã bán hết
+obj_remain_hidden:Giữ ẩn nấp càng lâu càng tốt
+obj_reinforcements_timer:Viện binh địch trong
+
+dialog_steel:[$A0A0A0]Narianne:[] "Hiện tại chúng tôi có thể đổi 30 sắt lấy 50 bánh mì. Nếu ngài đồng ý, chúng ta có thể gửi tài nguyên cho nhau ngay bây giờ."
+dialog_cloth:[$A0A0A0]Narianne:[] "Hiện tại chúng tôi có thể đổi 50 vải lấy 25 bia ale. Nếu ngài đồng ý, chúng ta có thể gửi tài nguyên cho nhau ngay bây giờ."
+dialog_steel_not_ready:[$A0A0A0]Narianne:[] "Tôi xin lỗi, nhưng hiện tại chúng tôi không thể đổi 30 sắt lấy 50 bánh mì. Vui lòng xây một kho chứa và dự trữ các tài nguyên cần thiết trước."
+dialog_cloth_not_ready:[$A0A0A0]Narianne:[] "Tôi xin lỗi, nhưng hiện tại chúng tôi không thể đổi 50 vải lấy 25 bia ale. Vui lòng xây một kho chứa và dự trữ các tài nguyên cần thiết trước."
+dialog_btn_confirm:Chấp nhận giao dịch
+dialog_btn_reject:Để sau
+
+msg_intro_01:Trong khi giám sát việc xây dựng trại ban đầu, các trinh sát của bạn đến.
+msg_intro_02:[$00D0FF]Trinh sát:[] "Tôi có tin tốt cho ngài, thưa ngài."
+msg_intro_03:[$00B3FF]Bạn:[] "Tuyệt vời! Dạo này những tin như vậy hiếm lắm. Ngươi đã phát hiện ra gì?"
+msg_intro_04:[$00D0FF]Trinh sát:[] "Greedfare kiểm soát hai mỏ ở đây. Một cái ngay phía bắc gọi là Mỏ Mới, cái còn lại là Mỏ Cũ. Cả hai có vẻ đều không biết về sự xuất hiện của chúng ta."
+msg_intro_05:[$0073FF]Đội trưởng Aston:[] "Vậy, chúng ta có thể chuẩn bị một cuộc tấn công mạnh mẽ và đánh úp chúng."
+msg_intro_06:[$00D0FF]Trinh sát:[] "Có vẻ là vậy, Đội trưởng. Thưa ngài, tôi cũng phát hiện vài người ở phía đông. Họ có vẻ không thù địch, nhưng ngài có thể muốn tự mình nói chuyện với họ. Có vẻ họ là thương nhân."
+msg_intro_07:[$00B3FF]Bạn:[] "Ngươi nghĩ họ có thể bán cho chúng ta thứ gì hữu ích không?"
+msg_intro_08:[$00D0FF]Trinh sát:[] "Có lẽ vậy, thưa ngài. Nhưng như tôi nói, ngài nên tự đến thăm họ. Chỉ cần tránh xa tầm nhìn của các tháp canh của kẻ địch."
+msg_intro_09:[$0073FF]Đội trưởng Aston:[] "Có lẽ các thương nhân có thứ gì đó hữu ích cho quân đội của chúng ta. Nếu tôi nhớ không nhầm, có vài thương nhân thép và vải trong khu vực."
+msg_intro_10:[$00B3FF]Bạn:[] "Nghe có vẻ là một việc đáng làm. Còn gì nữa ta nên biết trước khi chúng ta lên đường không?"
+msg_intro_11:[$00D0FF]Trinh sát:[] "Chỉ có vậy thôi, thưa ngài."
+msg_intro_12:[$0073FF]Đội trưởng Aston:[] "Thưa ngài, nếu tôi có thể nói, hãy cẩn thận trong chuyến thăm thương nhân. Nếu kẻ địch thấy chúng ta, chúng sẽ gọi viện binh. Có quá nhiều lực lượng địch gần đây để chúng ta bị phát hiện quá sớm. Khi thời điểm đến, chúng ta nên có một đội quân hùng mạnh đã chuẩn bị."
+
+msg_traders_welcome_01:[$808080]Albrecht:[] "Dừng lại! Ai đó?"
+msg_traders_welcome_02:[$00B3FF]Bạn:[] "Ngài Edgar Haytow. Và ngươi là ai?"
+msg_traders_welcome_03:[$808080]Albrecht:[] "Albrecht, hiệp sĩ tốt. Chúng tôi là thương nhân từ phương xa."
+msg_traders_welcome_04:[$00B3FF]Bạn:[] "Vậy, các ngươi phục vụ ai? Vị thế của các ngươi trong cuộc nổi loạn chống lại nhà vua của chúng ta là gì?"
+msg_traders_welcome_05:[$808080]Albrecht:[] "À, nổi loạn, nội chiến, chiến tranh thường... Tất cả đều như nhau với tôi, hiệp sĩ tốt. Tôi vui mừng nói rằng tôi không phục vụ ai cả. Xung đột của các ngài là của riêng các ngài. Tất cả những gì tôi quan tâm là một cuộc trao đổi công bằng."
+msg_traders_welcome_06:[$00B3FF]Bạn:[] "Vậy các ngươi bán gì?"
+msg_traders_welcome_07:[$808080]Albrecht:[] "đủ loại đồ trang sức, thánh tích, và rượu vang hảo hạng. Nhưng tôi e rằng những thứ này sẽ chẳng có ích gì cho ngài. Ngài có lẽ sẽ thích thứ gì đó phù hợp hơn với cuộc chiến của mình, tôi đoán vậy?"
+msg_traders_welcome_08:[$00B3FF]Bạn:[] "Đúng vậy. Vài bộ giáp tấm sẽ hữu ích hơn nhiều cho ta."
+msg_traders_welcome_09:[$808080]Albrecht:[] "Cửa hàng của tôi quá khiêm tốn cho loại xa xỉ đó, nhưng tôi có thể cung cấp cho ngài vải và sắt để người của ngài tự chế tạo giáp chất lượng tốt. Hiện tại, chúng tôi thiếu lương thực cho chuyến đi tiếp theo. Nếu ngài có thể cung cấp cho chúng tôi bia ale và bánh mì, chúng ta có thỏa thuận. Khi ngài có tài nguyên và một kho chứa sẵn sàng, hãy nói chuyện với con gái tôi ở bàn bên cạnh kho chứa của chúng tôi."
+
+msg_spotted_units_01:Một số đơn vị của bạn đã đi quá xa và bị các tháp canh của kẻ địch phát hiện. Bạn phải hành động nhanh chóng trước khi kẻ địch có thể huy động toàn bộ lực lượng.
+
+msg_supply_no_storehouse:Xe tiếp tế đã đến, nhưng không tìm thấy kho chứa hợp lệ nào để chúng đổ tài nguyên vào. Chúng đang chờ lệnh của bạn.
+
+msg_time_running_out_01:[$00D0FF]Trinh sát:[] "Thưa ngài! Chúng tôi đã phát hiện trinh sát của kẻ địch!"
+msg_time_running_out_02:[$00B3FF]Bạn:[] "Chúng có thấy chúng ta không?"
+msg_time_running_out_03:[$00D0FF]Trinh sát:[] "Chúng có thấy, nhưng rồi có một tai nạn..."
+msg_time_running_out_04:[$00B3FF]Bạn:[] "Tai nạn gì?"
+msg_time_running_out_05:[$00D0FF]Trinh sát:[] "Chà, cái tai nạn mà móng ngựa của tôi, rìu của tôi, đầu của chúng, một cái xẻng gỉ, một cái hố sâu dưới đất, và cả đống thứ khác... tất cả đều gặp nhau và xảy ra."
+msg_time_running_out_06:[$00B3FF]Bạn:[] "Sao ta lại còn hỏi chứ... Làm tốt lắm. Chúng ta có nên mong đợi thêm những chuyến thăm như vậy không?"
+msg_time_running_out_07:[$00D0FF]Trinh sát:[] "Vâng, thưa ngài. Tai nạn vẫn xảy ra. Nhưng có một phong tục khó chịu là người ta bắt đầu đánh hơi xung quanh, cố tìm hiểu tại sao bạn bè của họ không quay về. Chúng ta nên nhanh chóng chuẩn bị."
+
+msg_spotted_timeout_01:[$00D0FF]Trinh sát:[] "Thưa ngài, phát hiện thêm nhiều trinh sát ở gần!"
+msg_spotted_timeout_02:[$00B3FF]Bạn:[] "Chúng có gặp thêm "tai nạn" như ngươi nói lần trước không?"
+msg_spotted_timeout_03:[$00D0FF]Trinh sát:[] "Hầu hết đều gặp, nhưng không phải tất cả. Chắc chắn chúng ta sẽ có khách, và sớm thôi."
+msg_spotted_timeout_04:[$00B3FF]Bạn:[] "Ta hiểu rồi. Chúng ta sẽ phải xoay xở với những gì có. Vào vị trí chiến đấu, các người!"
+
+msg_outro_01:Nhiều xác của binh lính mặc giáp nặng nằm xung quanh bạn, nhưng các mỏ giờ đã thuộc về bạn.
+msg_outro_02:[$00D0FF]Trinh sát:[] "Tôi nghĩ chúng ta đã hết người để gây tai nạn rồi, thưa ngài."
+msg_outro_03:[$00B3FF]Bạn:[] "Đây là trò chơi với ngươi sao?"
+msg_outro_04:[$00D0FF]Trinh sát:[] "... Người ta không thể lúc nào cũng ảm đạm được. Nó cũ kỹ rồi. Còn cũ nhanh hơn cả việc già đi trở nên cũ kỹ. Đây không phải là một trò chơi đẫm máu với tôi, thưa ngài, nhưng tôi sẽ thích nếu nó có thể là vậy."
+
+msg_outro_05:Vài khoảnh khắc sau...
+msg_outro_06:[$14FF14]Người Đưa Tin:[] "Thưa ngài, Công tước Royce cử tôi đến. Thống chế Greedfare đang truy đuổi quân của công tước, nhưng ông ta có nghe về các cuộc tấn công của ngài vào các mỏ. Ông ta đã gửi viện binh."
+msg_outro_07:[$00B3FF]Bạn:[] "Chúng ta có bao nhiêu thời gian?"
+msg_outro_08:[$14FF14]Người Đưa Tin:[] "Một hoặc hai ngày, cùng lắm. Công tước hỏi ngài có đủ lực lượng còn lại để tấn công mỏ cuối cùng, xa hơn về phía tây không."
+msg_outro_09:[$00B3FF]Bạn:[] "Sẽ không dễ, đặc biệt là giờ chúng đã cảnh giác cao độ. Nhưng chúng ta có thể thử. Chúng ta nên thử. Sẽ không có cơ hội nào tốt hơn bây giờ để cắt đứt thống chế khỏi những tài nguyên quý giá nhất của ông ta."
+msg_outro_10:[$14FF14]Người Đưa Tin:[] "Tôi sẽ trở về với lãnh chúa của tôi, thưa ngài. Ông ấy sẽ hài lòng với quyết tâm của ngài. Chúng tôi sẽ cố gắng hết sức để cầm chân thống chế trong khi ngài hoàn thành việc ở đây."
+msg_outro_11:[$0073FF]Đội trưởng Aston:[] "Tôi không thích điều này, thưa ngài. Greedfare sẽ rất tức giận vì những gì chúng ta đã làm ở đây. Ông ta sẽ nhìn thấu mưu kế của Royce và cử quân về phía chúng ta."
+msg_outro_12:[$00B3FF]Bạn:[] "Ta cũng hoàn toàn không thích điều này. Nhưng chúng ta có lựa chọn nào? Nếu muốn hạ bệ thống chế, chúng ta cần kết thúc chuyện này."

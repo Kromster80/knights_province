@@ -1,0 +1,61 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:[$0061FF]Ngài Blackberry[] đã rút lui, nhưng chỉ để tập hợp lại quân đang tháo chạy. Khi hắn chuẩn bị gây thêm rắc rối, bạn quyết định truy đuổi, cùng với các hiệp sĩ đã đào ngũ khỏi hắn và lãnh chúa của hắn, [$0000FF]Thống chế Greedfare[]. Giờ là lúc đối mặt với tay sai của thống chế trên chiến trường.
+
+player_01:Ngài Haytow
+player_02:Ngài Blackberry
+player_03:Ngài Deadmane
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_aston_name:Đội trưởng Aston
+hero_blackberry_name:Ngài Blackberry
+hero_deadmane_name:Ngài Deadmane
+
+obj_defeat_enemy:Đánh bại quân đội của [$0061FF]Ngài Blackberry[]
+obj_enemy_troops_defeated:Kẻ địch đã bị đánh bại
+obj_player_troops_lost:Binh lính đã mất
+obj_time_left:Thời gian còn lại
+
+result_score:Điểm đạt được
+
+msg_intro_01:Bạn dành một chút thời gian để tập hợp lực lượng trước khi lên đường truy đuổi Ngài Blackberry. Những đồng minh mới của bạn, do Ngài Everett chỉ huy, hành quân bên cạnh bạn, sẵn sàng hỗ trợ. Khi bình minh ló dạng, bạn đến một thung lũng đáng ngại, khoảng không mờ tối của nó gợi lên những nguy hiểm phía trước.
+
+msg_scout_report_01:[$00D0FF]Trinh sát Tiên phong:[] "Thưa ngài! Đó là một cuộc phục kích! Quân mặc giáp nặng đang chặn con đường phía trước, và chúng đã dựng chướng ngại vật để chặn hoàn toàn! Hầu hết chúng được trang bị kích và nỏ, thưa ngài."
+msg_scout_report_02:[$00D0FF]Trinh sát Phía Đông:[] "Thêm nhiều kẻ đến từ phía đông, thưa ngài! Chiến binh rìu và lính cung! Và có một ngọn đồi - có vẻ chúng đã đào công sự và củng cố vị trí ở đó nữa."
+msg_scout_report_03:[$00D0FF]Trinh sát Phía Bắc:[] "Trinh sát, chiến binh kiếm, và lính cung đến từ phía bắc, thưa ngài! Và có vẻ con đường ở đó cũng bị chặn hoàn toàn."
+msg_scout_report_04:[$0000FF]Ngài Everett:[] "Tôi đã cảnh báo ngài sẽ có một cuộc phục kích chờ đợi, Ngài Haytow. Nhưng chúng tôi sẵn sàng, và Blackberry không hề biết chúng tôi ở đây cùng ngài. Hãy cùng nhau đối mặt với bình minh đỏ này."
+msg_scout_report_05:[$0073FF]Đội trưởng Aston:[] "Chúng tôi chờ lệnh của ngài, thưa ngài. Nhanh lên, chúng ta cần tổ chức quân đội!"
+msg_scout_report_06:[$00B3FF]Bạn:[] "Vào vị trí chiến đấu, các người! Chúng ta sẽ bảo vệ vị trí hiện tại, và sau đó chúng ta sẽ tìm cách tiến lên! Vương quốc trông cậy vào chúng ta!"
+
+msg_barricades_01:[$0073FF]Đội trưởng Aston:[] "Người của Blackberry đã dựng vài chướng ngại vật, thưa ngài."
+msg_barricades_02:[$00B3FF]Bạn:[] "Thật không may. Chúng ta thiếu thiết bị công thành để phá chúng."
+msg_barricades_03:[$0000FF]Ngài Everett:[] "Nếu tôi có thể nói, chúng ta cũng thiếu thời gian, Ngài Haytow. Trinh sát của chúng ta đã phát hiện một lối đi - một thung lũng nhỏ ở phía nam."
+msg_barricades_04:[$00B3FF]Bạn:[] "Ta ghét chính ý tưởng bị dồn vào một cuộc phục kích khác. Nhưng chúng ta cần truy đuổi Ngài Blackberry, trước khi hắn trốn thoát lần nữa. Được rồi, chúng ta sẽ tiến về phía nam."
+
+msg_reinforcements_01:[$61793F]Ngài Deadmane:[] "Ngài Haytow! Tôi vinh dự được gặp ngài cuối cùng."
+msg_reinforcements_02:[$00B3FF]Bạn:[] "Chúng ta đang bận việc ở đây. Ngươi là ai và việc của ngươi là gì?"
+msg_reinforcements_03:[$61793F]Ngài Deadmane:[] "Tên tôi là Deadmane, tôi phục vụ Công tước Royce. Ông ấy cử chúng tôi đến hỗ trợ ngài."
+msg_reinforcements_04:[$00B3FF]Bạn:[] "Tuyệt vời. Tham gia cùng người của ta. Chúng ta cần tiến về phía tây. Ta không muốn Ngài Blackberry trốn thoát khỏi chúng ta lần nữa."
+msg_reinforcements_05:[$61793F]Ngài Deadmane:[] "Chúng tôi thuộc quyền chỉ huy của ngài, Ngài Haytow."
+
+msg_road_open_01:Con đường đến Lâu đài Greedfare đã mở, nhưng chúng ta vẫn cần xử lý Ngài Blackberry.
+
+msg_blackberry_finale_01:[$0061FF]Ngài Blackberry:[] "Ngươi đúng là kẻ phiền phức nhất, Haytow. Và ngươi nữa, Everett! Ta sẽ lột da ngươi vì sự phản bội của ngươi!"
+msg_blackberry_finale_02:[$0000FF]Ngài Everett:[] "Chúc may mắn với việc đó, đồ sâu bọ."
+msg_blackberry_finale_03:[$00B3FF]Bạn:[] "Đủ rồi! Ngài Blackberry, hãy hạ vũ khí, và ta thề ngươi sẽ được đối xử công bằng và theo đúng quy tắc!"
+msg_blackberry_finale_04:[$0061FF]Ngài Blackberry:[] "Ta khinh bỉ quy tắc và lòng thương xót của ngươi. Ta không phải con điếm tầm thường để bị bán lấy tiền chuộc. Cha ngươi hiểu điều gì cần phải làm, nhưng rõ ràng ngươi chỉ là kẻ vô vọng."
+msg_blackberry_finale_05:[$00B3FF]Bạn:[] "Cha ta? Ông ấy có liên quan gì đến tất cả chuyện này?"
+msg_blackberry_finale_06:[$0061FF]Ngài Blackberry:[] "Đủ nói rồi. Các người, xung phong!"
+
+msg_blackberry_fall_01:Ngài Blackberry ngã xuống, trúng nhiều đòn. Hắn đang mất máu nhanh chóng, và bạn không chắc hắn còn bao nhiêu thời gian trên cõi đời này.
+msg_blackberry_fall_02:[$0061FF]Ngài Blackberry:[] "Bị đánh bại bởi một kẻ nửa nông dân... Thật là một trò đùa."
+msg_blackberry_fall_03:[$00B3FF]Bạn:[] "Đâu cần phải đến mức này, Ngài Blackberry. Ngài đã nhắc đến cha ta - hãy giải thích, và các thầy thuốc của ta sẽ làm những gì có thể cho ngài."
+msg_blackberry_fall_04:[$0061FF]Ngài Blackberry:[] "Không cần lòng từ thiện của ngươi. Ta là người chết, dù có chuyện gì xảy ra. Cả hai chúng ta đều biết điều đó. Nhưng ta sẽ nói cho ngươi điều này: Cha ngươi không muốn Benton II lên ngôi - ông ấy định ủng hộ Greedfare."
+msg_blackberry_fall_05:[$00B3FF]Bạn:[] "Dối trá và lừa lọc! Cha ta chết trong một tai nạn đấu thương hơn một năm trước!"
+msg_blackberry_fall_06:[$0061FF]Ngài Blackberry:[] "Cậu bé ngốc... Ngươi thực sự nghĩ chúng ta bắt đầu chuẩn bị cuộc nổi loạn này từ hôm qua sao? Cha ngươi là một trong những người đầu tiên lên kế hoạch tham gia. Hãy hỏi những người hầu và binh lính của chính ngươi..."
+msg_blackberry_fall_07:Trước khi ai kịp can thiệp, Blackberry rút một con dao găm rondel từ thắt lưng. Không chút do dự, hắn đâm nó vào cổ mình và chết vài giây sau đó.
+
+msg_outro_01:Trận chiến đã kết thúc, nhưng bạn cảm thấy trống rỗng. Cha bạn chắc chắn không phải kẻ phản bội, phải không? Ông ấy luôn nói về danh dự, về quy tắc hiệp sĩ. Có lẽ bạn nên nói chuyện với Đội trưởng Aston khi có nhiều thời gian hơn cho việc này.
+msg_outro_02:[$0000FF]Ngài Everett:[] "Blackberry đã gục ngã, nhưng Greedfare vẫn còn đứng vững. Con đường đến lâu đài của ông ta giờ đã mở, Ngài Haytow. Chúng ta có nên tiến về đó ngay bây giờ không?"
+msg_outro_03:[$00B3FF]Bạn:[] "Vâng... Ta nghĩ đã đến lúc bao vây nhà của Thống chế Greedfare. Ngài Deadmane, chúng ta có sự hỗ trợ của công tước không?"
+msg_outro_04:[$61793F]Ngài Deadmane:[] "Lần cuối tôi thấy ông ấy, ông ấy đang cố dụ quân của Greedfare về phía nam. Điều này sẽ khiến lâu đài của ông ta hở trước cuộc tấn công của chúng ta. Tôi không biết liệu ông ấy có thể tự mình tham gia cuộc tấn công của chúng ta không, nhưng ông ấy đã chỉ thị chúng tôi tham gia cùng ngài, và đó là điều chúng tôi sẽ làm. Hãy tiến về phía nam, Ngài Haytow."

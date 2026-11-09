@@ -1,0 +1,77 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:Hãy mạo hiểm đến Ốc Đảo Đá Máu bị nguyền rủa, nơi những kẻ phản bội đã trỗi dậy thành xác sống. Hãy xây dựng một thành trì, thu thập tài nguyên, và chiến đấu chống lại với sự giúp đỡ của các thánh kỵ sĩ địa phương. Mục tiêu của bạn rất đơn giản: giết càng nhiều xác sống càng tốt trong khi sống sót qua những đợt tấn công không ngừng và thanh tẩy vùng đất khỏi lời nguyền.
+
+player_human:Người Sống
+player_paladin:Thánh Kỵ Sĩ
+player_undead:Xác Sống
+
+obj_collect_resources:Thu thập tài nguyên
+obj_slay_undead:Giết xác sống
+obj_difficulty:Độ khó
+obj_time_left:Thời gian còn lại
+obj_visit_paladins:Thăm [$00FFFF]thánh kỵ sĩ[]
+
+rpg_lbl_exp:kinh nghiệm
+
+lbl_score:Điểm
+
+lbl_captured:đã chiếm
+lbl_lost:đã mất
+lbl_gold_ore:[$00FFFF]quặng vàng[]
+lbl_gold:[$00DDDD]vàng[]
+lbl_iron_ore:[$FFFF00]quặng sắt[]
+lbl_steel:[$DDDD00]thép[]
+lbl_sword:[$FCFCB8]kiếm[]
+lbl_halberd:[$FCFCB8]kích[]
+lbl_crossbow:[$FCFCB8]nỏ[]
+lbl_shield:[$FCFCB8]khiên thép[]
+lbl_armor:[$FCFCB8]giáp thép[]
+
+unit_militia_name:Dân quân
+unit_axe_name:Chiến binh rìu
+unit_pike_name:Lính giáo
+unit_bow_name:Lính cung
+unit_scout_name:Trinh sát
+unit_sword_name:Chiến binh kiếm
+unit_halberd_name:Lính kích
+unit_crossbow_name:Lính nỏ
+unit_knight_name:Hiệp sĩ
+unit_paladin_name:Thánh Kỵ Sĩ
+unit_paladin_master_name:Thánh Kỵ Sĩ Bậc Thầy
+unit_monk_name:Tu sĩ
+unit_skeleton_name:Bộ xương
+unit_skeleton_axe_name:Bộ xương rìu
+unit_skeleton_sword_name:Bộ xương kiếm
+unit_skeleton_bow_name:Bộ xương cung thủ
+unit_undead_name_01:Yếu ớt
+unit_undead_name_02:Suy nhược
+unit_undead_name_03:Thường
+unit_undead_name_04:Nguy hiểm
+unit_undead_name_05:Khủng khiếp
+unit_undead_name_06:Ác mộng
+
+msg_intro_01:Hoàng đế cử bạn đi truy đuổi đội quân đã phản bội ông ta. Bạn và quân của mình đã phi ngựa suốt đường đến Ốc Đảo Đá Máu, chỉ để phát hiện ra ai đó hoặc thứ gì đó đã giết chết bọn phản bội. Có vẻ cái chết của chúng chỉ là khởi đầu. Bọn phản bội đã chết, nhưng chúng vẫn bước đi. Những bộ xương bị nguyền rủa của chúng ám ảnh khu vực này, và bạn thiếu nguồn tiếp tế để chạy về nhà.
+
+msg_intro_02:[$00B0FF][u]MỤC TIÊU:[/u][]
+msg_intro_03:[$00FFFF]Thiết lập một căn cứ an toàn và có thể phòng thủ.[] Xác sống sẽ không chấp nhận người sống trong lãnh địa của chúng.
+msg_intro_04:[$00FFFF]Chiếm các xe chở hàng.[] Bọn phản bội để lại tài nguyên quý giá. Xe chở hàng có tốc độ di chuyển tăng và được tự động gửi đến các tòa nhà phù hợp khi bị chiếm.
+msg_intro_05:[$00FFFF]Tìm sự giúp đỡ từ các thánh kỵ sĩ địa phương.[] Họ có kinh nghiệm chiến đấu với xác sống hơn bạn.
+msg_intro_06:[$00FFFF]Thu thập tài nguyên.[] Chúng cho nhiều điểm khi được thu hồi.
+msg_intro_07:[$00FFFF]Giết xác sống.[] Mỗi xác sống bị giết cũng cho một ít điểm.
+
+msg_intro_08:[$00B0FF][u]LUẬT ĐẶC BIỆT:[/u][]
+msg_intro_09:Toàn bộ [u]bộ binh[/u] của bạn được [$00FFFF][u]+25% HP[/u][]!
+msg_intro_10:Toàn bộ [u]giáo[/u] của bạn được [$00FFFF][u]+50% HP[/u][] và [$00FFFF][u]+100% SÁT THƯƠNG[/u][]!
+msg_intro_11:[$00FFFF]Các đơn vị của bạn nhận kinh nghiệm từ xác sống bị giết[] (trừ khi chúng ở trong tháp) - tăng [u]HP, sát thương, tầm nhìn[/u], và dần dần nhận được màu trắng của thánh kỵ sĩ. Hãy giữ các đơn vị của bạn sống, đặc biệt là các cựu binh.
+msg_intro_12:[$00FFFF]Tất cả các đơn vị đã ngã xuống mà bạn mất sẽ quay lại ám ảnh bạn.[] Toàn bộ khu vực đều bị nguyền rủa.
+msg_intro_13:Vị trí xe chở hàng của kẻ địch được tiết lộ và đánh dấu trên bản đồ nhỏ. [$007FFF]Vùng cam[] và đặc biệt là [$0000FF]vùng đỏ[] ở xa hơn, có [u]tăng cường lính canh và phần thưởng[/u] so với các [$00FFFF]vùng vàng[] gần đó.
+msg_intro_14:Xác sống trở nên đông hơn và mạnh hơn khi [$00FFFF]số độ khó[] tăng lên.
+
+msg_paladin_met_01:Dòng tu của các thánh kỵ sĩ đã lập một căn cứ ở đây. Thủ lĩnh của họ nói với bạn rằng họ là những hiệp sĩ mạnh mẽ nhất mà bạn có thể nghĩ đến, nhưng họ thiếu trang bị để giúp bạn. Bạn sẽ cần trả [$00FFFF]25 vàng để trang bị cho một thánh kỵ sĩ[].
+msg_paladin_met_02:Nếu các đơn vị của bạn bị thương, bạn có thể đặt chúng vào [$00FFFF]ốc đảo chữa lành phía sau thủ lĩnh thánh kỵ sĩ[]. Các tu sĩ sẽ chữa lành các đơn vị của bạn rất nhanh, miễn là chúng không tham chiến.
+
+dialog_paladin_available:Bạn có đủ [$00FFFF]vàng[] trong ít nhất một trại của mình. Bạn có muốn trang bị cho các thánh kỵ sĩ không? Mỗi người sẽ tốn [$00FFFF]25 vàng[].
+dialog_paladin_unavailable:Để trang bị cho một thánh kỵ sĩ, bạn cần có một trại chứa ít nhất [$00FFFF]25 vàng[]. Hiện tại, không có trại nào như vậy.
+paladin_btn_hire:Thuê
+paladin_btn_close:Đóng

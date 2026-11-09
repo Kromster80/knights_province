@@ -1,0 +1,30 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:Bạn là [$00B3FF]Ngài Edgar Haytow[] - và dù dòng dõi của bạn không hẳn là huyền thoại, với thân phận Haytow khiêm nhường của xứ Haytow, bạn vẫn được mời đến bữa tiệc hoàng gia gần đây. Vài ngày sau, bạn đang trở về Haytow, quê hương của mình...
+
+player_01:Ngài Haytow
+player_02:Bọn Cướp
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_aston_name:Đội trưởng Aston
+
+obj_kill_bandits:Đánh bại tất cả [$61793F]Bọn Cướp[]
+obj_defend_town:Bảo vệ [$07FFFF]quê hương[] của bạn
+obj_army_survives:[$07FFFF]Quân đội[] của bạn phải sống sót
+
+msg_intro_01:Cách thị trấn Haytow một quãng ngắn...
+msg_intro_02:[$0073FF]Đội trưởng Aston:[] "Thưa ngài, tôi không biết ngài thế nào, nhưng tôi thực sự mong được về nhà. Tôi kiệt sức rồi."
+msg_intro_03:[$00B3FF]Bạn:[] "Ừ, bữa tiệc đúng là mệt thật. Và không khí chắc chắn cũng chẳng khá hơn. Tôi không rõ nhà vua đang tranh cãi điều gì với vài quý tộc, nhưng có vẻ nghiêm trọng. Tôi mừng vì chúng ta có thể bỏ lại tất cả phía sau. Chính trị chưa bao giờ thực sự dành cho tôi."
+msg_intro_04:[$0073FF]Đội trưởng Aston:[] "Mọi cuộc đi săn và dừng chân trên đường về đều là những trò tiêu khiển tốt, nhưng đã làm chúng ta chậm trễ khá nhiều. Người dân của ngài cần-"
+msg_intro_05:[$00B3FF]Bạn:[] "Khoan! Ngài có ngửi thấy không? Khói nhiều lắm... Nhiều quá đến mức không thể là mấy tiệm bánh làm thêm giờ. Lỡ có hỏa hoạn thì sao?"
+msg_intro_06:[$0073FF]Đội trưởng Aston:[] "Hoặc tệ hơn, Haytow có thể đang bị tấn công!"
+msg_intro_07:[$00B3FF]Bạn:[] "Chết tiệt. Các người! Vào vị trí chiến đấu! Bỏ trò chơi lại, chúng ta có việc cấp bách hơn!"
+
+msg_outro_01:Quân của bạn đã xử lý được tất cả bọn cướp tấn công. Những kẻ còn lại đã chạy trốn về phía bắc.
+msg_outro_02:[$0073FF]Đội trưởng Aston:[] "Ngài có sao không, thưa ngài?"
+msg_outro_03:[$00B3FF]Bạn:[] "Vài vết móp và xước trên giáp, nhưng nhìn chung vẫn nguyên vẹn. Còn ngài thì sao?"
+msg_outro_04:[$0073FF]Đội trưởng Aston:[] "Tôi cũng vậy. Nông dân chắc chắn đã hoảng sợ, và nhiều tòa nhà sẽ cần sửa chữa, nhưng Haytow tạm thời an toàn."
+msg_outro_05:[$00B3FF]Bạn:[] "Chúng ta có biết những kẻ này là ai không? Chúng đến từ đâu?"
+msg_outro_06:[$0073FF]Đội trưởng Aston:[] "Không rõ, chúng ta không có tù nhân nào còn sống để hỏi. Nhưng chúng đến từ phía bắc, và cũng chạy trốn theo hướng đó. Có vẻ chúng nhắm vào nguồn tiếp tế mùa đông của chúng ta, thưa ngài."
+msg_outro_07:[$00B3FF]Bạn:[] "Đội trưởng, khi người dân dập tắt được các đám cháy, tôi cần ngài giúp tôi tổ chức dân quân. Ngài sẽ ở lại đây và bảo vệ thị trấn. Tôi sẽ dẫn vài binh lính truy đuổi bọn cướp đã bỏ chạy. Tôi muốn đi đến tận cùng của chuyện này."
+msg_outro_08:[$0073FF]Đội trưởng Aston:[] "Vâng theo lệnh ngài."

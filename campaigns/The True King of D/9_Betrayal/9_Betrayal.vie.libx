@@ -1,0 +1,19 @@
+﻿0:Kinghts Dzapan
+1:Quân Hoàng gia đang hành quân! |Binh lính của ngài vẫn trung thành với ngài và sát cánh cùng chúng ta. |Bởi một sự trùng hợp kỳ lạ, quân từ các làng lân cận đã quyết định tham gia cùng chúng ta.
+2:[$00FFFF]Tiêu diệt quân Hoàng gia []
+3:Rút lui! ||Viện binh của Nhà Vua đã đến, thật không may chúng ta không thể phá vỡ được phòng thủ. ||Hãy rút lui về một vị trí an toàn, sau đó xây một khu định cư để cung cấp cho ngài binh lính nhằm chọc thủng phòng thủ của kẻ địch. |Bảo vệ binh lính của ngài bằng mọi giá, mất họ nghĩa là thua cuộc chiến.
+4:[$00FFFF]Xây Trại []
+5:Đâu đó gần đây có một Trại Chó giống bán những con ngựa nhanh nhất trong toàn vương quốc. ||Nói chuyện với Người Chăn Nuôi đứng cạnh Trại Giống.
+6:Trại Ngựa Hoang.
+7:|Xin chào, |Ta bán những con ngựa nhanh nhất trong toàn vương quốc |chỉ với 5 vàng. ||| Ngài có muốn Giao dịch không? |||||[$C0C0C0]Giao dịch có thể được lặp lại bằng cách mở lại bức thư.[]
+8:Giao dịch thất bại! |Chúng ta không tìm thấy Pháo Đài của ngài, hãy xây nó rồi thử lại.
+9:Giao dịch thành công, chúng ta sẽ giao ngựa của ngài đến Pháo Đài sớm.
+10:Thật không may, nguồn vàng của ngài quá thấp.
+11:Ngài không có Pháo Đài, con Ngựa đã chạy mất!
+12:Đơn hàng đã hoàn thành, con Ngựa đã được giao đến Pháo Đài.
+13:[$00FFFF]Tiêu diệt các Khu Định Cư Hoàng Gia[]
+14:Giao dịch
+17:Làng núi đã đầu hàng Nhà Vua ||Bọn cướp này nổi tiếng với những hành vi tàn bạo khủng khiếp. Nhà vua, lợi dụng dân man rợ, khủng bố người dân khắp vương quốc, đòi cống vật. ||Đánh bại lính đánh thuê man rợ, thiêu rụi làng của chúng, và sau đó người dân sẽ tìm thấy hòa bình.
+18:Đồng minh
+19:Quân Hoàng gia
+20:Khu Định Cư Hoàng Gia

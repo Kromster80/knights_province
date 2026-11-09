@@ -1,0 +1,195 @@
+﻿0:Kinghts Dzapan
+1:Chúng ta đang đến gần Thủ Đô Hoàng Gia. |Những vùng đất màu mỡ nhất tập trung ở đây và cũng có những ngọn núi giàu tài nguyên. |Những vùng đất này là nơi nguy hiểm nhất trong toàn vương quốc và nhiều thị trấn của kẻ địch nằm gần đó, nên hãy cảnh giác và cẩn thận.
+2:Đâu đó ở phía tây bắc có một ngôi làng nhỏ với lính đánh thuê, những kẻ có thể làm bất cứ điều gì với số vàng thích hợp. |Chúng ta nên tìm nó, để có cơ hội chiêu mộ vài binh lính của họ.
+3:Tìm ngôi làng có lính đánh thuê
+4:Làng của lính đánh thuê
+5:Đã đến lúc nghĩ về trận chiến quyết định. Hãy cử một điệp viên, để hắn có thể vẽ bản đồ cho nhiệm vụ tiếp theo.
+6:Một điệp viên đã được cử đi
+7:Điệp viên của chúng ta đã trở về với bản đồ và hiểu biết về vùng lân cận lâu đài. |Từ thông tin này, chúng ta kết luận rằng nhiệm vụ tiếp theo phụ thuộc hoàn toàn vào kết quả của nhiệm vụ này! |Toàn bộ tài nguyên ở vùng đất quanh Lâu Đài Hoàng Gia đã cạn kiệt hoàn toàn. |Để thắng trong trận chiến tiếp theo, chúng ta cần một Quân đội khổng lồ, mà chúng ta có thể tạo ra bằng sự giàu có của những vùng đất này. ||Hãy tập hợp và huấn luyện một Quân đội vĩ đại, để cùng nó chúng ta sẽ tiến vào nhiệm vụ tiếp theo.
+8:Huấn luyện một Quân đội trước khi kết thúc nhiệm vụ này.
+9:Bẫy! |Chúng ta thấy mình đang ở trong một cánh đồng đầy bẫy, và chúng ta phải thoát ra càng nhanh càng tốt.
+10:Đồ khốn! |Ngươi nghĩ rằng ngươi, ngươi có thể đánh bại ta...
+11:Chúng ta đã tìm thấy một số nguồn tiếp tế của kẻ địch. Hãy mang chúng về căn cứ của chúng ta.
+12:Đánh bại tất cả kẻ địch
+13:Kẻ Địch
+14:Nalgene D.Jabr
+15:
+16:THÁC NƯỚC - Tướng Kowalik
+17:----------------------------
+30:Chào mừng!
+31:Hmm... có gì đó/ai đó ở đó.
+32:Chúng ta đã chờ ngươi... lâu, rất lâu rồi!
+33:Các ngươi là ai?
+34:Chúng ta là một đội hình bí mật của thủ lĩnh Nalgene Stein. |Chúng ta đã ẩn náu trong thác nước đó rất lâu, chờ đợi ngươi đến.
+35:Đội hình quân sự của cha ta?
+36:Đúng vậy.|| Chúng ta đã ẩn náu và bảo vệ cha ngươi. |Tên ta là Tướng Kowalik. |Sau cái chết của ông ấy, chúng ta sống trong bóng tối của thế giới, chờ đợi ngươi đến với hy vọng. |Giờ binh lính của chúng ta thuộc về ngươi. Phục vụ bên cạnh ngươi là một món quà, thưa ngài.
+37:Chúng ta có nên tin họ không? Có lẽ đó là một cái bẫy? ||Tin họ?
+38:CÓ
+39:Nhân danh vị vua thật!||Vào trận!
+40:KHÔNG
+41:Quyết định của ngươi làm chúng ta vô cùng buồn, nhưng chúng ta sẽ thực hiện ý chí của ngươi. ||Tạm biệt thưa ngài.
+42:
+43:LÀNG LÍNH ĐÁNH THUÊ - Tướng Malkowski
+44:-------------------------------------
+50:Chào mừng nhà thám hiểm, điều gì mang ngươi đến ngôi làng nhỏ của chúng ta? Ta hy vọng ngươi không tìm rắc rối?
+51:Ta tìm những binh lính háo hức chiến đấu.
+52:Háo hức chiến đấu, ngươi nói... |Ở đây có rất nhiều, chỉ cần nhìn quanh làng và hỏi người dân, tất nhiên chỉ khi ngươi có thứ gì đó giá trị để đề nghị ha ha ha...
+53:
+55:Xin chào người lạ, ngươi có uống chút bia với chúng ta không?
+56:Xin chào, bia hmm...
+57:Uống một chút
+58:Với những kẻ như ngươi, cho bia là lãng phí. Cút đi!
+59:Không, cảm ơn
+60:Vậy thì cút đi!
+61:
+64:10 vàng
+65:Chào mừng, |Ngươi trông như một chiến binh, ngươi có muốn tham gia Quân đội của ta không?
+66:Chào! |Quân đội của ngươi? Và quân đội đó ở đâu? Ta không thấy quân đội nào ở đây cả...
+67:Quân đội đang chờ bên cạnh cổng thị trấn của ta. |Ta tìm những chiến binh như ngươi, ngươi có tham gia cùng chúng ta không?
+68:Có thể có, có thể không, tất cả phụ thuộc vào những gì ngươi có để đề nghị?
+69:Ta có thể đề nghị ngươi 10 vàng!
+70:Ok, ta sẽ nhận, nhưng lựa chọn là của ngươi. |||Trả:
+71:10 vàng! Đồ ngốc, ngươi thực sự nghĩ chúng ta sẽ để ngươi tiến vào vùng đất của chúng ta sao?
+72:Đùa thôi, không ai trong chư hầu của ta sẽ tham gia "Quân đội" độc ác của ngươi. |Ta sẽ lấy số vàng đó của ngươi như tiền trả cho việc vào thị trấn của chúng ta. |Ngươi có 5 phút và sau đó tốt hơn hết là biến đi!
+73:Chúng ta không nhận được vàng của ngươi, đồ phản bội! |Ta nghi ngờ ngươi muốn lừa ta, giờ hãy chuẩn bị chết!
+74:20 vàng
+
+75:Dừng lại, đứng ngay đó! |Một kẻ khốn như ngươi làm gì trong khu của chúng ta?
+76:Ta tìm đồng minh để chiến đấu với kẻ thù của ta
+77:Với kẻ thù của ngươi... Và kẻ thù của ngươi là ai?
+78:Đó là nhà vua hiện tại, một kẻ phản bội và sát nhân...
+79:Nhà vua yêu quý của chúng ta. ||Thật tình cờ là người ủng hộ lớn nhất của chúng ta chính là nhà vua.
+80:...
+81:Vậy... ||Ngươi may mắn là ta là một người công bằng. |Nếu ngươi trả cho chúng ta 50 vàng, chúng ta sẽ để ngươi đi. Nếu không, thì ngươi sẽ ra khỏi đây trong một cái bao.
+82:Không trả
+83:Chết đi!
+84:Trả 50 vàng
+85:Tạm biệt.
+86:Chúng ta không nhận được vàng của ngươi, cút đi!
+87:
+90:Chào, người lính trẻ
+91:Xin chào |Ngươi trông như một cựu binh
+92:Đúng vậy, ta đã từng phục vụ vì một mục đích tốt đẹp, nhưng đó là những ngày đã qua.
+93:Ngươi có muốn giúp chúng ta trong cuộc chiến chống lại Bạo Chúa không?
+94:Bạo Chúa... Đã lâu không nghe nói về bạo chúa nào, đó là ai?
+95:Đó là Nhà Vua!
+96:Nhà Vua, ngươi nói... |Ta không hiểu, ngươi có thể nói cho ta biết thêm không?
+97:Ta nghĩ ta không có gì để mất. |Ta sẽ nói cho ngươi điều mà chỉ vài người biết! |Rất, rất lâu trước đây, hoàng tộc đã giết người thừa kế hợp pháp và chiếm quyền kiểm soát vương quốc, cũng đảm bảo rằng toàn bộ câu chuyện này bị xóa khỏi ký ức.
+98:Im lặng!
+99:...?
+100:Đừng nói gì nữa. ||"thì thầm" Nghe đây cậu bé, ta là một trong ba vị tướng của cha ngươi.
+101:Ngươi là gì...?
+102:Ngươi nghe đúng rồi, ta và hai vị tướng khác đã ẩn náu ở những vùng đất này sau cái chết của cha ngươi.
+103:Tại sao lại ở đây?
+104:Ngôi làng này là nơi ẩn náu tốt nhất trong toàn vương quốc. |Ngươi có nhớ câu nói cũ, "Trong hàm...
+105:...của một con gấu, không ai từng nhìn"
+106:Ta sẽ nói cho ngươi một bí mật, nhưng hứa rằng ngươi sẽ không nói với ai về nó. |Ta, Tướng Małkowski, là cánh tay phải của Cha ngươi và cùng với ta, chỉ huy hai đội hình khác, là các tướng Kwalik và Slew.
+107:Ta không biết rằng Cha sở hữu những lực lượng như vậy.
+108:Giờ, khi ngươi đã biết toàn bộ sự thật, ta và những binh lính trung thành của ta sẽ thuộc quyền chỉ huy của ngươi. |Làm ơn, hãy mang chúng ta theo.
+109:OK
+
+KHU RỪNG BÍ ẨN - Tướng Slew 
+-------------------------------------
+110:Chào mừng lữ khách, ngươi có nhận ra rằng ngươi đã đến một trong những nơi lâu đời nhất và bí ẩn nhất của đất nước này, Rừng của những Kẻ Tự Sát? |Đây là khu rừng tự nhiên và nguyên thủy cuối cùng trên lục địa này, đã không thay đổi trong hàng nghìn năm. ||Bất kỳ ai bước vào đều không bao giờ trở ra.
+111:Ta cần nghiên cứu nơi này.
+112:Ta sẽ nói cho ngươi một bí mật. Để sống sót và vượt qua, ngươi cần giải một vài câu đố.
+113:Câu đố? Ngươi đang nói về cái gì vậy?
+114:Hahaha... ||Chúc may mắn
+115:
+120:Xin chào đồ kỳ quặc.
+121:Kẻ kỳ quặc là ngươi mới đúng! |Tránh đường cho ta
+122:Câu đố, chỉ một câu đố nhỏ...
+123:Cái gì thế này... Ta nói rồi, tránh đường cho ta!
+124:Ngươi đã đến một khu rừng đầy câu đố, nên đã đến lúc chơi. Giải câu đố và... ||Câu đố số I ||Nó luôn đến, nhưng hôm nay nó sẽ không đến. Đó là gì?
+125:Rừng
+126:Câu trả lời sai, cuộc phiêu lưu của ngươi kết thúc ở đây, ngươi không thể đi xa hơn.
+127:Ngày mai
+128:Đúng, đây là câu trả lời đúng, ngươi có thể đi qua
+129:Người lính
+130:Câu trả lời sai, con đường vẫn bị chặn.
+131:
+135:Này, này người lạ, có thể nghe thấy ngươi từ xa hàng dặm. Tại sao ngươi ồn ào thế?
+136:Ta ồn ào... Lại một kẻ than vãn.
+137:Câu đố, chỉ một câu đố nhỏ... ||Ngươi sẽ gọi một pháp sư nào đó, kẻ dùng lửa để nối sắt, là gì?
+138:Thợ mộc
+139:Câu trả lời sai - quay lại đi!
+140:Thợ mỏ
+141:Ngươi gần đúng rồi, nhưng... Đi đi!
+142:Thợ xây
+143:Câu trả lời sai, con đường vẫn bị chặn
+144:Thợ rèn
+145:Đây là câu trả lời đúng, ngươi có thể đi qua.
+146:
+150:Dừng lại! Ta là người canh giữ khu rừng này, ngươi là ai?
+151:Không phải việc của ngươi.
+152:Không phải việc của ta, ngươi nói? Vậy thì ngươi không cho ta lựa chọn nào! Ngươi không thể đi xa hơn.
+153:Nhà thám hiểm
+154:Vậy thì hãy tìm nơi khác để "Thám hiểm"
+157:Vị Vua Tương Lai
+158:Vị vua tương lai? Đã có rất nhiều loại đó ở đây. |Ngươi không có vẻ là người có thể cai trị một vương quốc.
+159:Ta đã mạo hiểm khắp đất nước để đến góc nhỏ này của trái đất. Nếu ngươi không muốn tin ta thì đừng.
+160:Được rồi. Ta không biết tại sao, nhưng trực giác mách bảo ta có thể tin ngươi. |Ta chỉ cần ngươi trả lời câu hỏi cuối cùng của ta. Nếu câu trả lời của ngươi đúng, thì con đường phía trước sẽ mở ra cho ngươi. ||Tên của Vị Anh Hùng và Vị Tướng, người đã chiến đấu để bảo vệ mọi thường dân, là gì?
+163:Tướng Sasin
+164:Sasin... |Kẻ sát nhân và hiếp dâm! Cút đi.
+165:Tướng Prex
+166:Đây là câu trả lời sai. |Ta không thể để ngươi đi xa hơn.
+167:Tướng Slew
+168:Đúng rồi! |Cầu cho sức mạnh và trí tuệ luôn ở bên ngươi.
+169:Tướng Tion
+170:Vị tướng với cái tên đó chưa từng tồn tại. |Ta đã sai về ngươi, hãy rời khỏi rừng của chúng ta ngay lập tức.
+171:Tạm biệt cậu bé
+172:
+175:Ngươi là ai và làm sao ngươi đến được đây? |Nói nhanh lên nếu không thanh kiếm của ta sẽ nếm máu ngươi!
+176:Ta là... |Hmm... Trả lời điều đó có ý nghĩa gì không...
+177:Bỏ qua
+178:Vậy thì ngươi sẽ cảm nhận được độ sắc của thanh kiếm của ta!
+179:Trả lời
+180:Tốt! |Tên ta là Nalgene D.Jabr, ta là con trai của Nalgene D.Stein, người cai trị hợp pháp của vương quốc.
+181:Ngươi nói D... ngươi có nhận thức được mình vừa nói gì không?
+182:Vâng, ta biết ý nghĩa của điều đó.
+183:Ta không thể tin được, điều này là không thể... |Ngươi là ông ấy? Thực sự là ông ấy... con trai của Chủ nhân Stein?
+184:Đúng, ta chính là ông ấy.
+185:Không thể tin được, cuối cùng!
+186:Được rồi, vậy kế hoạch của ngươi là gì, tại sao ngươi đến đây?
+187:Ta đến đây vì:
+188:Ta muốn khám phá khu rừng này
+189:Ta hiểu rồi. Hãy nhớ, tương lai của vương quốc nằm trong tay ngươi!
+190:Ta tìm đồng minh
+191:Hmm... |Ngươi có biết những lời cuối cùng của cha ngươi là gì không? ||"Bạn bè, ta rời xa các ngươi, nhưng hy vọng sẽ không bao giờ rời xa các ngươi. Hãy chờ con trai ta, nó sẽ đến và dẫn dắt các ngươi"
+192:Bạn bè? Ông ấy đang nói về ai?
+193:Cha ngươi nói điều này với chúng ta: |- Tướng Kowalik |- Tướng Małkowski |và ta - Tướng Slew
+194:Trong một thời gian rất, rất dài, chúng ta đã ẩn náu trong khu rừng này, nhưng giờ là lúc cuối cùng thực hiện bước đi của chúng ta. |Từ giờ trở đi, lực lượng của chúng ta sẽ thuộc quyền chỉ huy của ngươi. Hãy chiến đấu!
+195:Chiến đấu thôi!
+196:
+197:NGHĨA TRANG
+198:-------------------------------------
+200:Nghĩa trang của những linh hồn bị trục xuất
+201:Nghĩa trang của những linh hồn bị trục xuất. ||Ở nơi này là mộ của những người lính bị lãng quên. Truyền thuyết kể rằng đến ngày nay những linh hồn này vẫn ám ảnh những kẻ đã sát hại họ. ||Hãy đến thăm và tôn vinh những người lính đã ngã xuống.
+203:                              R.I.P ||* Phó Đô đốc Gonig ...        ||* Chỉ huy Quân đoàn III          ||* Chết trong trận chiến giành Aros    |||''Người đàn ông với trái tim bằng đá, yên nghỉ''
+204:                              R.I.P ||* Đại tá Drong ...          ||* Chỉ huy Trung đoàn II          ||* Chết tại Gedor           |||''...''
+205:                              R.I.P ||* Binh nhì Brin               ||* ...                       ||* Chết trong trận chiến giành Aros
+206:                              R.I.P ||* Người lính vô danh            ||* ...                       ||* Chết trong trận chiến giành Brillon
+207:                              R.I.P ||* Tổng tư lệnh       ||* ...                       ||* ...                       |||''Một người thực sự tận tụy với quân đội'
+208:                              R.I.P ||* Người lính vô danh            ||* Chỉ huy Trung đoàn IV          ||
+209:                              R.I.P ||* ... Weg                      ||* ...                       ||* Chết tại Gedor
+210:                              R.I.P ||* Binh nhì Fed ...            ||* ...
+211:                              R.I.P ||* Binh nhất Gordon ... ||* ...                       ||* ...                       |||''Gord – yên nghỉ.''
+212:                              R.I.P ||* Binh nhì Dock ...           ||* ...                       ||* Chết trong trận chiến giành Brillon |||''Được biết đến với biệt danh Đại Bàng Khó Nắm''
+213:                              R.I.P ||* Binh nhất Fant ...   ||* ...                       ||* Chết tại Net             |||''Số phận con người là không thể biết''
+214:                              R.I.P ||* Binh nhì Mei                ||* Lính của Quân đoàn II
+215:                              R.I.P ||* Trung úy Down               ||* Lính của Quân đoàn II
+216:                              R.I.P ||* Trung úy Moddel             ||* Lính của Quân đoàn III
+217:                              R.I.P ||* Binh nhất Kluster    ||* Lính của Quân đoàn II
+218:                              R.I.P ||* Binh nhì Dard               ||* Lính của Quân đoàn II
+219:                              R.I.P ||* Đại tá Serowsky           ||* Lính của Quân đoàn I
+220:                              R.I.P ||* Phó Tướng Fish             ||* ...                       ||* Chết tại Aros             ||''Ta đã tìm thấy sự bình yên của mình''
+221:                              R.I.P ||* Thiếu úy Haber           ||* Lính của Quân đoàn I
+222:                              R.I.P ||* Thiếu tá Faroc                  ||* Lính của Quân đoàn III         ||* Chết trong trận chiến giành Brillon
+223:                              R.I.P ||* Trung tá Ribor           ||* Chỉ huy Trung đoàn I           ||* Chết trong trận chiến giành Aros
+224:                              R.I.P ||* Binh nhất Spak       ||* Lính của Quân đoàn III
+225:                              R.I.P ||* Đại úy Pinsen               ||* Lính của Quân đoàn III         ||* Chết trong trận chiến giành Brillon
+226:                              R.I.P ||* Binh nhì Dorsten            ||* ...
+227:                              R.I.P ||* Hạ sĩ Mozyl                 ||* Lính của Quân đoàn III         ||* Chết trong trận chiến giành Gedor
+228:                              R.I.P ||* Binh nhất Hux        ||* Lính của Quân đoàn I           ||* Chết trong trận chiến giành Gedor
+229:                              R.I.P ||* Trung sĩ Swap                ||* Lính của Quân đoàn III         ||* Chết trong trận chiến giành Brillon
+230:                              R.I.P ||* Trung sĩ Ward                ||* ...

@@ -1,0 +1,62 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:Bạn đã dẹp yên bọn cướp, nhưng chẳng có chút thỏa mãn nào khi làm vậy. Bọn cướp hóa ra chỉ là những người tị nạn nghèo khổ bị ép vào con đường đó bởi những kẻ cướp phá vô danh đang xâm chiếm vùng đất của [$14FF14]Công tước Royce[]. Vì Royce là bạn của cha bạn, bạn đã hứa giúp đỡ thủ lĩnh bọn cướp, [$61793F]Graham[]. Đã đến lúc làm rõ chuyện gì đang xảy ra tại lãnh địa của Royce.
+
+player_01:Ngài Haytow
+player_02:Người tị nạn
+player_03:Làng chài
+player_04:Nông trại
+player_05:Bọn cướp phá
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_graham_name:Graham
+
+obj_defend_fishing:Bảo vệ [$FF1313]Làng chài[]
+obj_defend_farm:Bảo vệ [$1313FF]Nông trại[]
+obj_defend_refugees:Bảo vệ [$61793F]Người tị nạn[]
+obj_destroy_town:Phá hủy thị trấn của [$000080]Bọn cướp phá[]
+obj_defeat_army:Đánh bại quân đội của [$000080]Bọn cướp phá[]
+
+msg_intro_01:Khi bạn đến, thủ lĩnh của những người tị nạn, người đã chờ đợi một cách sốt ruột, chào đón bạn.
+msg_intro_02:[$61793F]Graham:[] "Thưa ngài... Chúng tôi đã củng cố một ngôi làng bỏ hoang mà chúng tôi tìm thấy ở đây. Chúng tôi sẽ bảo vệ nó bằng những gì còn lại. Ngài có chút thời gian để trinh sát và chuẩn bị tấn công bọn khốn đó."
+msg_intro_03:[$00B3FF]Bạn:[] "Làm tốt lắm. Cảm ơn ngươi. Tất cả những gì chúng ta cần từ ngươi là cầm chân chúng để chúng ta có thời gian lập bàn đạp."
+msg_intro_04:[$61793F]Graham:[] "Sẽ không dễ đâu, thưa ngài. Chúng không chỉ đốt nhà của chúng tôi - chúng còn lấy cắp rất nhiều đồ của chúng tôi, và vài ngôi làng đã trả cho chúng cống vật nặng nề để chúng tha cho."
+msg_intro_05:[$00B3FF]Bạn:[] "Vậy chúng có lẽ có vị trí vững chắc và dự trữ nhiều tiếp tế. Thật tốt khi biết điều đó. Chúng ta sẽ phải cẩn thận."
+msg_intro_06:[$61793F]Graham:[] "Tôi biết chúng tôi không có quyền xin ngài điều này, thưa ngài... Nhưng bọn cướp phá đó đã đốt nhiều làng của chúng tôi và giết nhiều bạn bè của chúng tôi một cách lạnh lùng. Ngài biết tất cả những điều đó... Nhưng còn hơn thế nữa. Khi chúng tôi quay lại, chúng bắt đầu tấn công cả những người đã trả cống vật thay vì bỏ chạy hoặc bị tàn sát. Làm ơn..."
+msg_intro_07:[$00B3FF]Bạn:[] "Vậy, ngươi muốn ta bảo vệ những ngôi làng còn lại?"
+msg_intro_08:[$61793F]Graham:[] "Nếu ngài có thể, thưa ngài!"
+msg_intro_09:[$00B3FF]Bạn:[] "Đó là một việc làm danh dự. Ta sẽ xem có thể làm được gì. Dù sao đi nữa, những kẻ đó phải bị chặn lại."
+
+msg_fishing_threatened_01:[$61793F]Graham:[] "Thưa ngài, bọn cướp phá địch đang tiến về làng chài! Chúng sẽ đến đây sớm thôi!"
+msg_fishing_threatened_02:[$00B3FF]Bạn:[] "Chúng ta chưa có tài nguyên để chiến đấu với kẻ địch trên chiến trường mở!"
+msg_fishing_threatened_03:[$61793F]Graham:[] "Có thể, nhưng chúng ta không thể bỏ mặc họ. Chúng tôi sẽ gửi những gì có để giúp. Bất kỳ sự giúp đỡ nào ngài gửi đều được hoan nghênh."
+msg_fishing_threatened_04:[$00B3FF]Bạn:[] "Ta sẽ cân nhắc. Dù sao ta cũng chỉ có ít binh lính trong tay."
+
+msg_more_raiders_01:[$61793F]Graham:[] "Có vẻ chúng ta đã chọc tức chúng đúng mức rồi, thưa ngài. Chúng sắp tăng áp lực. Tôi hy vọng phòng thủ của chúng ta có thể cầm chân chúng. Hãy nhanh lên với việc huấn luyện quân đội, nếu không tất cả chúng ta sẽ sớm bị giẫm đạp!"
+
+msg_counterattacks_01:[$61793F]Graham:[] "Chúng ta đã chờ đủ lâu rồi! Ngài cần thêm bao nhiêu thời gian nữa, thưa ngài? Vì chúng ta không thể cứ nhìn chúng đốt vùng nông thôn mãi được. Chúng tôi sẽ cố gây áp lực lên trại của chúng. Ngài có cùng chúng tôi không?"
+msg_counterattacks_02:[$00B3FF]Bạn:[] "Ngươi nóng vội tấn công. Trại của chúng được canh gác nghiêm ngặt."
+msg_counterattacks_03:[$61793F]Graham:[] "Đúng vậy. Nhưng chúng tôi quay lại đây với một điều kiện: chúng tôi sẽ đánh bại chúng vì những gì chúng đã làm với chúng tôi. Có lẽ ngài có thể dùng các cuộc tấn công của chúng tôi làm nghi binh."
+
+msg_fishing_destroyed_01:[$61793F]Graham:[] "Thưa ngài, làng chài gần đây bị phá hủy rồi! Chúng tôi sẽ rút về nông trại ở phía bắc. Hy vọng chúng ta sẽ may mắn hơn khi bảo vệ nơi đó."
+
+msg_farm_destroyed_01:[$61793F]Graham:[] "Chết tiệt, chúng đã đốt cả nông trại đó nữa. Giờ chúng tôi sẽ cố đối phó với chúng dưới các tháp của chúng tôi. Tôi hy vọng ngài đã chuẩn bị sẵn một cuộc phản công. Chúng ta cần khiến bọn khốn này phải trả giá!"
+
+result_defend_allies:Bảo vệ những người tị nạn!
+
+msg_southern_visited_01:Sói và chó dại. Đó là tất cả những gì sống ở đây. Một thị trấn nhỏ từng đứng ở đây, với hệ thống phòng thủ riêng. Tuy nhiên, có vẻ chúng chẳng có ích gì. Bạn không khỏi rùng mình. Những gì còn lại của thị trấn không khác Haytow là mấy.
+
+msg_central_visited_01:Chỉ có những bóng ma lang thang ở khu vực này. Những người này đã từng làm gì để đáng phải chịu điều này chứ?
+
+msg_northern_visited_01:Những cuộc sống yên bình bị lãng phí. Sinh kế của họ bị đánh cắp, chỉ để nuôi quân đội. Khoan đã... Con đường về phía bắc đó dẫn đến đâu?
+
+msg_outro_01:Bạn đứng trong chiến thắng. Các ngôi làng giờ đây nằm dưới sự bảo vệ của bạn, và quân địch tan rã. Tuy nhiên, bạn chỉ có vài khoảnh khắc để lấy lại hơi thở trước khi một quý tộc, theo sau là đoàn tùy tùng, tiến đến. Có vẻ ông ta vừa đến để chứng kiến chiến thắng của bạn. Nhìn màu cờ của ông ta, ngay lập tức rõ ràng rằng bọn cướp phá này là người của ông ta.
+msg_outro_02:[$000080]Lãnh chúa Hargrave:[] "Haytow... Từ khi nào mà những kẻ nông dân như ngươi lại quan tâm đến những trò chơi của người lớn vậy?"
+msg_outro_03:[$00B3FF]Bạn:[] "Đốt cháy vùng nông thôn và xua đuổi hàng đống người tị nạn đói khổ về phía ta là thứ ngươi gọi là trò chơi của người lớn sao? Ngươi nghĩ ngươi là ai?"
+msg_outro_04:[$000080]Lãnh chúa Hargrave:[] "Sự ngu dốt của ngươi chỉ càng làm nổi bật lý do tại sao ngươi nên quay về thị trấn nhỏ của mình và ngừng xen vào những việc không phải của mình. Ta biết huy hiệu của một kẻ tầm thường như ngươi, vậy mà ngươi lại không nhận ra của ta?! Ta là Lãnh chúa Clifford Hargrave, và cuộc chiến của ta với Royce là của riêng ta!"
+msg_outro_05:[$00B3FF]Bạn:[] "Thật không may, cuộc xung đột của ngươi đã trở thành việc của ta ngay khi thị trấn của ta bốc cháy. Nếu ngươi muốn chiến đấu với Công tước Royce, ngươi cứ tự do, nhưng hãy để các ngôi làng lân cận ta ra khỏi chuyện này."
+msg_outro_06:[$000080]Lãnh chúa Hargrave:[] "Các ngôi làng có hai lựa chọn: trả cống vật và ngừng ủng hộ Royce, hoặc bị đốt. Và sẽ không có gì thay đổi về điều đó, Haytow. Nếu ngươi muốn lao vào vì chúng ở đây và ngay bây giờ, cứ tự nhiên. Ngươi có thể đối mặt với ta và đoàn tùy tùng của ta ở phía bắc, để cứu những ngôi làng nhỏ bé quý giá của ngươi khỏi càng thêm đẫm máu. Hoặc, ngươi có thể bỏ đi và về nhà. Hãy dùng thời gian ngươi có trước khi ta đến tìm ngươi."
+msg_outro_07:[$00B3FF]Bạn:[] "Quay về với quân của ngươi đi, Lãnh chúa Hargrave. Chúng ta sẽ gặp nhau trên chiến trường, ở đây và ngay bây giờ."
+msg_outro_08:Khi vị lãnh chúa rời đi về phía bắc, chuẩn bị quân cho cuộc đối đầu, một trong các trung sĩ của bạn tiến đến.
+msg_outro_09:[$00D0FF]Trung sĩ:[] "Thưa ngài... Xin thứ lỗi, ngài đã đưa chúng ta đến đây, nhưng chúng ta không ở trong tình trạng tốt nhất sau tất cả các trận chiến."
+msg_outro_10:[$00B3FF]Bạn:[] "Ta biết rõ điều đó, nhưng chúng ta không thể rút lui. Không có sự bảo vệ của chúng ta, Lãnh chúa Hargrave sẽ làm những điều không thể nói ra với người của Graham sau tất cả chuyện này, và sau đó ông ta sẽ tập hợp lại quân đội để tấn công Haytow. Chúng ta không có lâu đài nào đủ mạnh để rút về. Nếu muốn thắng, chúng ta phải đánh bại đoàn tùy tùng của ông ta ở đây và ngay bây giờ, trước khi ông ta có thể tập hợp những kẻ cướp phá đang tháo chạy. Các người, tiến về phía bắc!"

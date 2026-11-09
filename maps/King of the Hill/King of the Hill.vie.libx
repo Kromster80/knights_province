@@ -1,0 +1,29 @@
+﻿0:Amaroth
+1:Giữ [$00FFFF]Ngọn Đồi[] chống lại càng nhiều kẻ địch càng tốt. Bạn có thể đối mặt với tối đa 8 kẻ địch - càng đối mặt nhiều, và càng nhanh tiêu diệt chúng, bạn càng ghi được nhiều điểm. Chúc may mắn!
+
+player_02:Kẻ địch phía Tây Bắc
+player_03:Kẻ địch phía Đông Nam
+player_04:Kẻ địch phía Bắc
+player_05:Kẻ địch phía Nam
+player_06:Kẻ địch phía Đông Bắc
+player_07:Kẻ địch phía Tây Nam
+player_08:Kẻ địch phía Đông
+player_09:Kẻ địch phía Tây
+
+obj_destroy_towns:Phá hủy các thị trấn của kẻ địch
+obj_current_score:Điểm hiện tại
+obj_score_per_kill:Điểm hiện tại cho mỗi thị trấn bị phá hủy
+
+result_win_01:Ngọn đồi được bảo vệ!
+result_win_02:Đã đánh bại
+result_win_03:Điểm đạt được:
+
+result_lose_01:Mất ngọn đồi!
+result_lose_02:Đã đánh bại 
+result_lose_03:Điểm đạt được:
+
+dialog_enemy_amount_01:Thưa Bệ hạ, chào mừng đến với [$00FFFF]Ngọn Đồi[] của ngài! Tôi hy vọng ngài không chọn nơi này để chết! Hãy nói cho tôi biết, ngài muốn đối mặt với bao nhiêu kẻ địch?
+dialog_enemy_amount_02:Ngài sẽ nhận được [$00FFFF]100 điểm[] cho mỗi kẻ địch bị đánh bại.
+dialog_enemy_amount_03:Ngoài ra, ngài sẽ nhận được [$00FFFF]tối đa 240 điểm thưởng[] cho tốc độ đánh bại kẻ địch (1 điểm cho mỗi phút trước [$00FFFF]04:00:00[]).
+dialog_enemy_amount_04:Tất cả điểm ngài nhận được đều được [$00FFFF]nhân với số lượng kẻ địch[] mà ngài đã đặt ban đầu trên bản đồ. Vậy nên, nếu ngài chọn chiến đấu với 4 kẻ địch, ngài sẽ nhận được gấp 4 lần số điểm cho mỗi kẻ địch bị đánh bại so với mô tả ở trên.
+dialog_enemy_amount_05:Để đánh bại một kẻ địch, ngài phải phá hủy tất cả các tòa nhà chính của thị trấn của chúng ([$00FFFF]Trại, Pháo Đài, Doanh Trại[]).

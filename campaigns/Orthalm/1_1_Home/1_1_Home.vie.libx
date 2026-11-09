@@ -1,0 +1,16 @@
+﻿0:DuckingDuke
+1:Sự Suy Tàn của Orthalm - Màn 1, Nhiệm vụ 1 - Nhà||Dù bạn không có quan hệ họ hàng với Vua Rodewic, bạn vẫn không khỏi cảm thấy đôi chút buồn bã trước cái chết của ông. Chưa đầy một tháng trôi qua sau thất bại gần Medis và giờ đây ngay cả điền trang của bạn cũng đang bị quân đội Medis và lính đánh thuê Kimian của chúng đe dọa. Bạn cần đẩy lùi những kẻ xâm lược và bảo vệ người dân của mình.
+3:Lãnh chúa Seefort
+4:Bọn Cướp Phá Medis
+5:Thị Trấn Lorken
+6:Quân Đội Medis
+7:Lính Đánh Thuê Kimian
+15:Đẩy lùi cuộc tấn công
+16:Đuổi [$ffff80]Bọn Cướp Phá[] ra khỏi [$80bdff]Lorken[]
+17:Xây dựng lại các công trình bên ngoài của chúng ta
+18:Xây 3 Nông trại
+19:Xây 2 Xưởng nấu Cider
+20:Xây 2 Thợ đốn củi
+25:Thưa ngài!||[$ff4040]Quân đội Medis[] và lính đánh thuê [$bf00bf]Kimian[] của chúng đã phát động tấn công vào hệ thống phòng thủ cuối cùng của chúng ta, ngài phải làm gì đó nếu không tất cả chúng ta sẽ chết!||Quản gia của ngài,|Edward Krabbe
+26:Thưa lãnh chúa,||Quân đội dũng cảm và trung thành của ngài đã đánh bại cuộc tấn công ghê tởm của kẻ địch nhưng không phải không có tổn thất. Số lượng của chúng ta đã giảm sút và với việc Xưởng Chế Tạo Giáp bị phá hủy, chúng ta bị hạn chế trong việc chế tạo vũ khí cho Dân quân và một ít Lính cung cùng Lính giáo. Tệ hơn nữa, các chư hầu của chúng ta ở [$80bdff]Thị Trấn Lorken[] đã bị Bọn Cướp Phá tàn sát và các nông trại của chính chúng ta bị phá hủy. Chúng ta phải xử lý Bọn Cướp Phá nhanh chóng hoặc xây dựng lại các nông trại ngoại vi để đảm bảo không chết đói. Cũng hãy xây dựng lại các thợ đốn củi, chúng ta sẽ cần thêm gỗ cho vũ khí.||Quản gia của ngài,|Edward Krabbe
+27:Thưa ngài,||Những nỗ lực của ngài để xây dựng lại các nông trại và thợ đốn củi ngoại vi đã không bị bỏ qua, một nhóm lớn nông dân đã chạy trốn khỏi cuộc tấn công của kẻ địch đã quay trở lại với vũ khí trong tay và háo hức giúp ngài loại bỏ những lực lượng cuối cùng của kẻ địch!||Quản gia của ngài, Edward Krabbe

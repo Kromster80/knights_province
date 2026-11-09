@@ -1,0 +1,47 @@
+﻿#Eng texts by Amaroth
+0:Amaroth
+1:Không có tên cướp nào bị bắt sống, nhưng một số đã chạy trốn về phía bắc, nơi chúng xuất phát. Điều này có nghĩa phải có một trại cần bị nhổ tận gốc. Bạn dập tắt các đám cháy, triệu tập dân quân, giao cho [$0073FF]Đội trưởng Aston[] nhiệm vụ bảo vệ lâu đài của bạn (hoặc những gì còn lại của nó) trong lúc bạn vắng mặt, và tiến quân theo bọn [$61793F]cướp[] đang tháo chạy.
+
+player_01:Ngài Haytow
+player_02:Bọn Cướp
+player_03:Quân Hoàng gia
+
+hero_haytow_name:Ngài Edgar Haytow
+hero_graham_name:Cướp Graham
+hero_linton_name:Trung sĩ Linton
+
+obj_destroy_bandit_town:Phá hủy thị trấn của [$61793F]Bọn Cướp[]
+obj_defeat_bandit_army:Đánh bại quân đội [$61793F]Bọn Cướp[]
+
+msg_intro_01:Vài ngày sau...
+msg_intro_02:Bạn tìm thấy một doanh trại nhỏ với những binh lính mang màu cờ hoàng gia. Bạn không rõ họ đang làm gì ở đây, nhưng có vẻ họ đang bị tấn công bởi chính bọn cướp đó! Có lẽ bạn nên hợp lực.
+
+msg_join_forces_01:[$00B3FF]Bạn:[] "Các binh lính! Ai là thủ lĩnh của các người? Và chuyện gì đang xảy ra ở đây?"
+msg_join_forces_02:[$A040A0]Trung sĩ Linton:[] "Thưa ngài! Chúng tôi chỉ đi ngang qua, thì đội trưởng của chúng tôi bị bọn khốn này giết chết không vì lý do gì, và giờ chúng có vẻ muốn lấy nguồn tiếp tế của chúng tôi! Chúng tôi cần giúp đỡ!"
+msg_join_forces_03:[$00B3FF]Bạn:[] "Bọn cướp này cũng đã tấn công Haytow. Chúng ta cần hợp lực và chấm dứt chuyện này. Nhân danh nhà vua của chúng ta, các người có tham gia cùng tôi không?"
+msg_join_forces_04:[$A040A0]Trung sĩ Linton:[] "Tất nhiên rồi thưa ngài, đã đến lúc mang hòa bình tốt đẹp của nhà vua đến nơi này!"
+
+msg_more_coming_01:[$A040A0]Trung sĩ Linton:[] "Đánh hay lắm thưa ngài. Ngài có sao không?"
+msg_more_coming_02:[$00B3FF]Bạn:[] "Vài vết xước và móp, không có gì vĩnh viễn. Ngài có nghe thấy không?"
+msg_more_coming_03:[$A040A0]Trung sĩ Linton:[] "Chết tiệt, tôi nghe thấy. Các người, tập hợp lại! Thêm nhiều kẻ đang đến!"
+
+msg_attacks_resuming_01:[$00D0FF]Trinh sát:[] "Thưa ngài! Có vẻ trại của bọn cướp đang chuẩn bị thêm các cuộc tấn công!"
+msg_attacks_resuming_02:[$00B3FF]Bạn:[] "Những kẻ này hoặc là dũng cảm hoặc là hoàn toàn tuyệt vọng. Hoặc cả hai. Tôi không nghĩ chuyện này sẽ dễ dàng, nhưng hẳn phải có điều gì đó hơn là lòng tham ở những người này."
+msg_attacks_resuming_03:[$A040A0]Trung sĩ Linton:[] "Ngài nói xem, bọn cướp bình thường đến giờ sẽ bỏ cuộc và đơn giản chuyển đi nơi khác. Chúng ta thực sự không đáng để chúng liều mạng."
+msg_attacks_resuming_04:[$00B3FF]Bạn:[] "Có lẽ chúng không còn nơi nào để đi. Xa hơn về phía bắc là vùng đất của Công tước Royce. Cha tôi biết Royce rất rõ. Tôi nhớ ông ấy chẳng hề tử tế gì với nạn cướp bóc."
+msg_attacks_resuming_05:[$A040A0]Trung sĩ Linton:[] "Giờ chúng ta cần đảm bảo có thể chịu đựng được các cuộc tấn công liên tục. Sau đó phản công càng sớm càng tốt."
+msg_attacks_resuming_06:[$00B3FF]Bạn:[] "Tôi muốn hỏi công tước về những người này trước, nhưng không có cách nào làm vậy. Chúng ta sẽ phải chiến đấu để mở đường. Chúng ta có bao nhiêu thời gian?"
+msg_attacks_resuming_07:[$A040A0]Trinh sát:[] "Tôi không chắc. Vài khoảnh khắc?"
+msg_attacks_resuming_08:[$00B3FF]Bạn:[] "Được rồi. Chúng ta sẽ phải xoay xở với những gì có."
+
+msg_outro_01:Cuộc chiến khó khăn hơn bạn tưởng, nhưng với sự giúp đỡ của Linton và người của anh ta, cuối cùng bạn đã mở được đường.
+msg_outro_02:[$00B3FF]Bạn:[] "Ngươi cuối cùng có chịu đầu hàng không, tên cướp?!"
+msg_outro_03:[$61793F]Cướp Graham:[] "Vâng! Thưa ngài, tôi cầu xin lòng thương xót của ngài!"
+msg_outro_04:[$00B3FF]Bạn:[] "Ngươi và băng nhóm của ngươi đã tấn công thị trấn của ta, đánh vào tường thành, cố đánh cắp nguồn tiếp tế của chúng ta và làm bị thương vài người dân của ta. Giờ ngươi cầu xin lòng thương xót? Ngươi là ai?"
+msg_outro_05:[$61793F]Cướp Graham:[] "Chúng tôi chỉ là người tị nạn, thưa ngài! Tên tôi là Graham. Tôi dẫn đầu nhóm này. Làng của chúng tôi bị đốt cháy, chúng tôi không có nơi nào để đi và không có gì để ăn! Chúng tôi đã thử ăn xin, nhưng chúng tôi đông quá, chỉ ăn xin thì không đủ nuôi tất cả!"
+msg_outro_06:[$00B3FF]Bạn:[] "Tại sao các ngươi bị tấn công? Ai đã tấn công các ngươi? Và các ngươi đến từ đâu?"
+msg_outro_07:[$61793F]Cướp Graham:[] "Không biết chúng là ai, thưa ngài. Chúng tôi đến từ vùng đất của Công tước Royce. Tất cả chúng tôi. Tôi nghĩ ông ấy đã chọc giận vài kẻ xấu, và quân đội của ông ấy bị đánh bại. Chúng tôi chạy trốn, nhưng rồi nhận ra điều đó không nuôi sống được gia đình, thưa ngài. Chúng tôi không muốn làm hại ai, chúng tôi đã cố làm điều đó một cách tử tế."
+msg_outro_08:[$00B3FF]Bạn:[] "Nhân danh tất cả những gì thiêng liêng, thật là một mớ hỗn độn. Graham, ngươi và người của ngươi thuộc về vùng đất của các ngươi. Đáng lẽ ta phải treo cổ tất cả các ngươi trên ngọn đồi gần nhất, nhưng ta không thể để gia đình các ngươi chết đói trên lương tâm mình. Ngươi nói ngươi nhận ra rằng chạy trốn sẽ không nuôi sống gia đình. Nếu đúng như vậy, ngươi có giúp ta mang công lý đến cho những kẻ đã đẩy tất cả chúng ta vào tình cảnh này không?"
+msg_outro_09:[$61793F]Cướp Graham:[] "Không chạy trốn nữa, thưa ngài! Ngài thật tốt bụng!"
+msg_outro_10:[$00B3FF]Bạn:[] "Ở Haytow chúng ta luôn có lương thực dư thừa. Chúng ta sẽ cung cấp cho người của ngươi những gì họ cần. Đổi lại, ta sẽ không thấy chuyện trộm cắp nữa. Và, ngươi sẽ chiến đấu bên cạnh ta chống lại những kẻ áp bức các ngươi. Công tước Royce là đồng minh và bạn của cha ta."
+msg_outro_11:[$61793F]Cướp Graham:[] "Không chạy trốn nữa và không trộm cắp nữa, thưa ngài! Đồng ý!"
