@@ -1,0 +1,6 @@
+//OPTIONAL MISSION\\
+The idea behind this mission was that the Player (1) needs to use their limited army of iron troops to help protect their Ally (2) from an initial attack by Medis forces (3) and then subsequent raids on the border by Kimian Mercenaries (4) as your ally rebuilds its town and forces.
+Notably there's a village belonging to Kimian sheepherds (6) beyond the border that if attacked should provoke a massive attack by the Kimian Army (5) who otherwise stay out of the fighting as long as the sheepherds or the border aren't violated.
+The tricky part being that additional supplies to strengthen your army should be scattered through the borderlands.
+
+The result of doing this optional mission should be that there won't be an attack from the rear by Kimian Mercenaries (15-20 T2 cavalry) in mission 6: Advance (which hasn't been implemented yet), the one group on the other side of the pass does remain in that mission regardless.
