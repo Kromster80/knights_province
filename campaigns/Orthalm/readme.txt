@@ -1,4 +1,3 @@
-The Fall and Rise of Orthalm campaign is created by Auke 'DuckingDuke' Bartelink.
-Contact - Discord: DuckingDuke#1444 - Gmail: darkianmaker@gmail.com.
+The Fall and Rise of Orthalm campaign is created by anonymous mapmaker.
 Distributed under CC BY license.
 2022-09-02

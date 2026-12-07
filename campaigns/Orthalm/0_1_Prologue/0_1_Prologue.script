@@ -1,6 +1,6 @@
 // Knights Province dynamic script.
 // Wiki available at: https://github.com/Kromster80/knights_province/wiki
-// Script made by DuckingDuke
+// Script made by anonymous mapmaker
 
 const
   HUMAN_PLAYER = 0;
